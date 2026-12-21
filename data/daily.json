@@ -1,3 +1,151 @@
 {
-  "quizzes": []
+  "quizzes": [
+    {
+      "date": "2026-12-21",
+      "createdAt": "2026-12-21T22:05:39.593Z",
+      "datasetVersion": "4a2385ed4d4eccfa",
+      "questions": [
+        {
+          "id": "1-2",
+          "chapterId": 1,
+          "number": 2,
+          "text": "L'approccio modellistico comprende:",
+          "options": [
+            "solo lo sviluppo di algoritmi",
+            "esclusivamente la costruzione di modelli matematici",
+            "la costruzione di modelli matematici e lo sviluppo di algoritmi di soluzione",
+            "l'analisi dei dati storici tramite modelli statistici"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "8-9",
+          "chapterId": 8,
+          "number": 9,
+          "text": "In un modello di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, se si ammettono giacenze nelle destinazioni, i vincoli di destinazione diventano:",
+          "options": [
+            "∑ᵢ xᵢⱼ ≤ bⱼ",
+            "∑ᵢ xᵢⱼ ≥ bⱼ",
+            "∑ᵢ xᵢⱼ = bⱼ",
+            "∑ⱼ xᵢⱼ = aᵢ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "5-8",
+          "chapterId": 5,
+          "number": 8,
+          "text": "In un problema discreto, un punto x̂ è un punto di minimo locale se:",
+          "options": [
+            "f(x̂) ≤ f(x) dove x sono alcuni punti casuali dell'insieme ammissibile",
+            "f(x̂) ≤ f(x) per ogni x ammissibile dell'intorno discreto di centro x̂",
+            "f(x̂) ≥ f(x) per ogni x nell'intorno sferico aperto B(x̂; ρ)",
+            "f(x̂) ≤ f(x) per ogni x nell'intorno sferico aperto B(x̂; ρ)"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "1-1",
+          "chapterId": 1,
+          "number": 1,
+          "text": "La Ricerca Operativa si propone di:",
+          "options": [
+            "supportare scientificamente problemi di decisione in sistemi complessi",
+            "semplificare problemi teorici senza applicazioni",
+            "basarsi esclusivamente sull'esperienza e sul buon senso",
+            "applicare modelli senza necessità di validazione nella realtà"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "4-3",
+          "chapterId": 4,
+          "number": 3,
+          "text": "Un problema di minimizzazione min f(x) con vincolo x ∈ S è illimitato inferiormente se:",
+          "options": [
+            "non ha soluzioni ammissibili",
+            "f(x) è costante per ogni x ∈ S",
+            "f(x) può assumere valori arbitrariamente piccoli per x ∈ S",
+            "esiste un valore L tale chef (x) ≥ L per ogni x ∈ S"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "8-7",
+          "chapterId": 8,
+          "number": 7,
+          "text": "Un problema di assegnamento, per il teorema di interezza:",
+          "options": [
+            "può essere risolto solo con algoritmi per programmazione lineare intera",
+            "può essere risolto con il metodo del simplesso",
+            "può essere risolto efficientemente con enumerazione esplicita",
+            "richiede vincoli di interezza per garantire soluzioni ottime intere"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "9-1",
+          "chapterId": 9,
+          "number": 1,
+          "text": "In un modello di allocazione con risorse concorrenti, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ e bᵢ disponibilità della risorsa Rᵢ, il vincolo di disponibilità della risorsa Rᵢ è:",
+          "options": [
+            "∑ⱼ aᵢⱼ xⱼ ≤ bᵢ",
+            "∑ᵢ aᵢⱼ xⱼ ≤ bⱼ",
+            "∑ⱼ aᵢⱼ xᵢⱼ ≤ bᵢ",
+            "∑ⱼ xⱼ ≤ aᵢ bᵢ"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "4-4",
+          "chapterId": 4,
+          "number": 4,
+          "text": "Nel problema min f(x) = x³ con vincolo x ∈ ℝ, il problema è:",
+          "options": [
+            "ammissibile con punto di minimo globale in x* = 0",
+            "illimitato inferiormente",
+            "limitato inferiormente ma privo di punto di minimo",
+            "inammissibile"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "2-2",
+          "chapterId": 2,
+          "number": 2,
+          "text": "In un modello di Programmazione Matematica, le variabili decisionali rappresentano:",
+          "options": [
+            "le quantità da determinare per prendere una decisione",
+            "i dati noti del problema",
+            "i vincoli da rispettare",
+            "i risultati ottimali"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "2-10",
+          "chapterId": 2,
+          "number": 10,
+          "text": "Il termine per il valore minimo ottenibile della funzione obiettivo in un problema di minimizzazione è:",
+          "options": [
+            "soluzione ottima",
+            "istanza ottima",
+            "valore limite",
+            "valore ottimo"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        }
+      ]
+    }
+  ]
 }
