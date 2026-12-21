@@ -1,4 +1,10 @@
 {
   "allowedEmail": "alemarra89@gmail.com",
-  "firebase": null
+  "firebase": {
+    "apiKey": "AIzaSyACYXvU8vlfr-J5TEEUEkYshYH6E7fm1Ds",
+    "authDomain": "ricerca-operativa-ict.firebaseapp.com",
+    "projectId": "ricerca-operativa-ict",
+    "messagingSenderId": "601546287527",
+    "appId": "1:601546287527:web:0b1b77b4c2b90a3a4cee82"
+  }
 }

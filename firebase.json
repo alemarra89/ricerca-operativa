@@ -1,5 +1,13 @@
 {
   "firestore": {"rules":"firestore.rules"},
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Ricerca operativa ICT",
+        "supportEmail": "alemarra89@gmail.com"
+      }
+    }
+  },
   "emulators": {
     "auth":{"port":9099},
     "firestore":{"port":8085},

@@ -2,6 +2,8 @@
 
 PWA per consultare le domande d’esame, fare quiz per capitolo e simulazioni da 30 domande in 30 minuti. Include preferiti, ripasso degli errori, storico e archivio dei quiz giornalieri. L’app conserva le risorse scaricate per lo studio offline.
 
+[Apri Ricerca operativa su GitHub Pages](https://alemarra89.github.io/ricerca-operativa/)
+
 ## Avvio locale
 
 ```powershell
@@ -25,6 +27,6 @@ Il workflow **Aggiorna domande e pubblica PWA** pubblica tramite GitHub Actions 
 
 ## Account e notifiche
 
-La sincronizzazione richiede la configurazione pubblica dell’app Firebase dedicata in `public/firebase-config.json`, il provider Google abilitato e le regole in `firestore.rules`. Verificare le regole con `npm run test:rules` usando Java 21.
+Il progetto Firebase `ricerca-operativa-ict` usa il piano Spark e Firestore Standard a Milano. La pagina **Account** permette di sincronizzare i progressi con l’account Google autorizzato. La configurazione client è in `public/firebase-config.json` e le regole sono in `firestore.rules`. Verificare le regole con `npm run test:rules` usando Java 21.
 
-Per abilitare le notifiche, `npm run setup:push` genera le chiavi VAPID dedicate. Impostare i segreti GitHub `VAPID_PRIVATE_KEY` e `PUSH_SERVICE_ACCOUNT_JSON` usando la chiave VAPID privata e la credenziale del mittente Firestore. Attivare le notifiche dalla pagina Account del dispositivo.
+Il workflow invia le notifiche dopo la pubblicazione del quiz giornaliero. Accedere alla pagina **Account** e scegliere **Attiva notifiche** sul dispositivo da registrare. La chiave privata VAPID e la credenziale del mittente dedicato sono custodite nei segreti GitHub `VAPID_PRIVATE_KEY` e `PUSH_SERVICE_ACCOUNT_JSON`.
