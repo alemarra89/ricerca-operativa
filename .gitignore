@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.local/
+*.pem
+*.key
+*service-account*.json
+esami-universita-*.json
+.env
+.env.*
+!.env.example
+*.tmp
+*-debug.log
+firebase-debug.log
+.firebase/

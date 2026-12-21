@@ -1,0 +1,1428 @@
+{
+  "version": "4a2385ed4d4eccfa",
+  "fetchedAt": "2026-12-21T22:01:09.963Z",
+  "source": {
+    "spreadsheetId": "1s_dlpCpsg91xXp7AvCzCbTqwTKY8bmy0d5bGmrsjqw0",
+    "sheetId": 968179977,
+    "title": "Esame di Ricerca operativa per ICT",
+    "sheet": "Domande"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Capitolo 1",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 2,
+      "title": "Capitolo 2",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 3,
+      "title": "Capitolo 3",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 4,
+      "title": "Capitolo 4",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 5,
+      "title": "Capitolo 5",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 6,
+      "title": "Capitolo 6",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 7,
+      "title": "Capitolo 7",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 8,
+      "title": "Capitolo 8",
+      "questionCount": 9,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 9,
+      "title": "Capitolo 9",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": 10,
+      "title": "Capitolo 10",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 11,
+      "title": "Capitolo 11",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 12,
+      "title": "Capitolo 12",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 13,
+      "title": "Capitolo 13",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 14,
+      "title": "Capitolo 14",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 16,
+      "title": "Capitolo 16",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 17,
+      "title": "Capitolo 17",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 18,
+      "title": "Capitolo 18",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 19,
+      "title": "Capitolo 19",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 20,
+      "title": "Capitolo 20",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": 21,
+      "title": "Capitolo 21",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    },
+    {
+      "id": "bonus",
+      "title": "Bonus",
+      "questionCount": 0,
+      "available": false,
+      "status": "empty",
+      "issues": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "1-1",
+      "chapterId": 1,
+      "number": 1,
+      "text": "La Ricerca Operativa si propone di:",
+      "options": [
+        "supportare scientificamente problemi di decisione in sistemi complessi",
+        "semplificare problemi teorici senza applicazioni",
+        "basarsi esclusivamente sull'esperienza e sul buon senso",
+        "applicare modelli senza necessità di validazione nella realtà"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "1-2",
+      "chapterId": 1,
+      "number": 2,
+      "text": "L'approccio modellistico comprende:",
+      "options": [
+        "solo lo sviluppo di algoritmi",
+        "esclusivamente la costruzione di modelli matematici",
+        "la costruzione di modelli matematici e lo sviluppo di algoritmi di soluzione",
+        "l'analisi dei dati storici tramite modelli statistici"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "1-3",
+      "chapterId": 1,
+      "number": 3,
+      "text": "La Ricerca Operativa trova applicazione:",
+      "options": [
+        "esclusivamente in ambito sanitario",
+        "in contesti che richiedono unicamente analisi descrittive dei dati",
+        "in situazioni teoriche prive di implicazioni pratiche",
+        "in molteplici settori come logistica, finanza e sanità"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "1-4",
+      "chapterId": 1,
+      "number": 4,
+      "text": "La prima fase dell'approccio modellistico è:",
+      "options": [
+        "l'applicazione di un algoritmo",
+        "la costruzione del modello",
+        "la validazione del modello",
+        "la definizione e l'analisi del problema"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "1-5",
+      "chapterId": 1,
+      "number": 5,
+      "text": "Durante la fase di costruzione e analisi di un modello, è importante:",
+      "options": [
+        "analizzare le proprietà teoriche del modello per comprenderne il comportamento",
+        "evitare di introdurre vincoli per lasciare libertà al decisore",
+        "eliminare parametri rilevanti per favorire rapidità di risoluzione",
+        "determinare una soluzione numerica"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "1-6",
+      "chapterId": 1,
+      "number": 6,
+      "text": "La funzione obiettivo in un modello di ottimizzazione serve a:",
+      "options": [
+        "rappresentare le incognite del problema",
+        "esprimere il criterio da ottimizzare",
+        "elencare i dati disponibili",
+        "imporre i vincoli del problema"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "1-7",
+      "chapterId": 1,
+      "number": 7,
+      "text": "Quando si parla di modello generalizzabile si intende un modello che:",
+      "options": [
+        "è costruito usando relazioni dipendenti dai dati osservati in un caso particolare",
+        "si basa su funzioni complesse e non lineari",
+        "è definito attraverso relazioni indipendenti dai valori specifici dei dati",
+        "può essere risolto solo con software commerciali avanzati"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "1-8",
+      "chapterId": 1,
+      "number": 8,
+      "text": "La Programmazione Lineare richiede che:",
+      "options": [
+        "la funzione obiettivo sia lineare e i vincoli siano di uguaglianza",
+        "i vincoli siano espressi con funzioni esponenziali",
+        "le variabili siano intere",
+        "la funzione obiettivo e i vincoli siano lineari"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "1-9",
+      "chapterId": 1,
+      "number": 9,
+      "text": "La Programmazione Intera è necessaria quando:",
+      "options": [
+        "le decisioni sono frazionabili",
+        "si lavora con dati statistici",
+        "alcune (o tutte) le variabili devono assumere valori interi o binari",
+        "le variabili possono assumere valori reali"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "1-10",
+      "chapterId": 1,
+      "number": 10,
+      "text": "Un tipico problema affrontato nella Teoria dei Grafi è:",
+      "options": [
+        "la previsione di serie temporali",
+        "problemi di ottimizzazione multi-obiettivo",
+        "cammino minimo tra due nodi",
+        "problemi di ottimizzazione non vincolati"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "2-1",
+      "chapterId": 2,
+      "number": 1,
+      "text": "Un buon modello di Programmazione Matematica deve garantire:",
+      "options": [
+        "massima complessità per rappresentare tutti i dettagli del sistema",
+        "equilibrio tra accuratezza e semplicità nella rappresentazione delle dinamiche del sistema in esame",
+        "massima velocità di calcolo indipendentemente dalla qualità dei risultati",
+        "estrema semplicità, anche se privo di capacità descrittiva della realtà"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "2-2",
+      "chapterId": 2,
+      "number": 2,
+      "text": "In un modello di Programmazione Matematica, le variabili decisionali rappresentano:",
+      "options": [
+        "le quantità da determinare per prendere una decisione",
+        "i dati noti del problema",
+        "i vincoli da rispettare",
+        "i risultati ottimali"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "2-3",
+      "chapterId": 2,
+      "number": 3,
+      "text": "La differenza tra modello parametrico e modello numerico è che:",
+      "options": [
+        "il modello parametrico descrive una famiglia di problemi, mentre il modello numerico riguarda un solo caso specifico",
+        "il modello numerico è espresso in forma simbolica, il parametrico in forma numerica",
+        "il modello numerico definisce la struttura logica del problema, mentre il modello parametrico riguarda un solo caso specifico",
+        "il modello parametrico può essere risolto direttamente da un solutore"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "2-4",
+      "chapterId": 2,
+      "number": 4,
+      "text": "Per formulazione parametrica si intende:",
+      "options": [
+        "la soluzione numerica di un problema",
+        "la formulazione ottenuta assegnando dei valori specifici ai parametri",
+        "la rappresentazione generale del problema con parametri simbolici",
+        "l'analisi dei risultati ottenuti"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "2-5",
+      "chapterId": 2,
+      "number": 5,
+      "text": "L'istanza di un problema decisionale rappresenta:",
+      "options": [
+        "l'insieme delle relazioni tra variabili e vincoli",
+        "i dati che definiscono un caso concreto del problema",
+        "la struttura generale del modello, indipendente dai dati",
+        "l'insieme dei parametri, lasciati simbolici"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "2-6",
+      "chapterId": 2,
+      "number": 6,
+      "text": "Il ruolo di un solutore di un problema di Programmazione Matematica è:",
+      "options": [
+        "formulare il modello generale",
+        "fornire i dati di input",
+        "risolvere il modello numerico per una specifica istanza",
+        "risolvere il modello parametrico"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "2-7",
+      "chapterId": 2,
+      "number": 7,
+      "text": "Se si cambiano i valori assegnati ai parametri in un modello di Programmazione Matematica:",
+      "options": [
+        "si cambia la struttura logica del modello",
+        "si modifica la funzione obiettivo ma non i vincoli",
+        "il problema perde validità e non può essere più risolto",
+        "si ottiene una nuova istanza dello stesso modello"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "2-8",
+      "chapterId": 2,
+      "number": 8,
+      "text": "<span data-img=\"https://ita02.s3.eu-west-1.amazonaws.com/videolezioni/prof_m.monaci/74112_IntrodAlla/tests-img/c783cf5e5ee6c348af58bd2282e2f902f79f.png\" class=\"inline-block cursor-pointer\"><img src=\"https://ita02.s3.eu-west-1.amazonaws.com/videolezioni/prof_m.monaci/74112_IntrodAlla/tests-img/c783cf5e5ee6c348af58bd2282e2f902f79f.png\" style=\"max-width: 100px; max-height: 100px;\"></span><br>Questo modello rappresenta:",
+      "options": [
+        "una soluzione ammissibile",
+        "una formulazione parametrica del problema",
+        "un'istanza del modello",
+        "un insieme di dati"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "2-9",
+      "chapterId": 2,
+      "number": 9,
+      "text": "<span data-img=\"https://ita02.s3.eu-west-1.amazonaws.com/videolezioni/prof_m.monaci/74112_IntrodAlla/tests-img/7cde56f74115962f10f2f8247b8d990f7f0a.png\" class=\"inline-block cursor-pointer\"><img src=\"https://ita02.s3.eu-west-1.amazonaws.com/videolezioni/prof_m.monaci/74112_IntrodAlla/tests-img/7cde56f74115962f10f2f8247b8d990f7f0a.png\" style=\"max-width: 100px; max-height: 100px;\"></span><br>Questo modello rappresenta:",
+      "options": [
+        "il modello generale di un problema",
+        "un modello parametrico",
+        "un modello numerico",
+        "una soluzione ottima"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "2-10",
+      "chapterId": 2,
+      "number": 10,
+      "text": "Il termine per il valore minimo ottenibile della funzione obiettivo in un problema di minimizzazione è:",
+      "options": [
+        "soluzione ottima",
+        "istanza ottima",
+        "valore limite",
+        "valore ottimo"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "3-1",
+      "chapterId": 3,
+      "number": 1,
+      "text": "Gli elementi fondamentali di un problema di Ottimizzazione sono:",
+      "options": [
+        "dataset e parametri di simulazione",
+        "condizioni iniziali, soluzioni approssimate, algoritmi di ricerca",
+        "derivate, integrali, limiti",
+        "variabili decisionali, funzione obiettivo, vincoli"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "3-2",
+      "chapterId": 3,
+      "number": 2,
+      "text": "Un vincolo di disuguaglianza si dice attivo in un punto:",
+      "options": [
+        "quando la disuguaglianza è strettamente verificata in quel punto",
+        "quando il punto non appartiene all'insieme ammissibile",
+        "quando il vincolo è equivalente a un altro vincolo",
+        "quando il vincolo è verificato all'uguaglianza in quel punto"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "3-3",
+      "chapterId": 3,
+      "number": 3,
+      "text": "L'insieme ammissibile di un problema di Ottimizzazione è:",
+      "options": [
+        "l'insieme dei vincoli ridondanti",
+        "l'insieme dei valori della funzione obiettivo",
+        "l'insieme delle possibili soluzioni che rispettano i vincoli",
+        "l'insieme dei dati sperimentali raccolti"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "3-4",
+      "chapterId": 3,
+      "number": 4,
+      "text": "Un vincolo di disuguaglianza del tipo g(x) ≤ b si può riscrivere come:",
+      "options": [
+        "g(x) ≥ b",
+        "−g(x) ≥ −b",
+        "g(x) ≤ b e g(x) ≥ b",
+        "g(x) = b"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "3-5",
+      "chapterId": 3,
+      "number": 5,
+      "text": "Il vincolo di uguaglianza 2x₁ + 4x₂ = −3 è equivalente al sistema di disuguaglianze del tipo '≥':",
+      "options": [
+        "<p>2x<sub>1</sub> + 4x<sub>2</sub> ≥ −3 e −(2x<sub>1</sub> + 4x<sub>2</sub>) ≥ 3</p>",
+        "<p>2x<sub>1</sub> + 4x<sub>2</sub> ≥ −3 e 2x<sub>1</sub> + 4x<sub>2</sub> ≥ 3</p>",
+        "2x₁ + 4x₂ ≤ 3 e 2x₁ + 4x₂ ≥ 3",
+        "<p>2x<sub>1</sub> + 4x<sub>2</sub> ≥ −3 e (−2x<sub>1</sub> − 4x<sub>2</sub>) ≥ −3</p>"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "3-6",
+      "chapterId": 3,
+      "number": 6,
+      "text": "Un problema è di Programmazione Lineare quando:",
+      "options": [
+        "la funzione obiettivo è quadratica e i vincoli sono funzioni lineari",
+        "la funzione obiettivo e i vincoli sono funzioni lineari",
+        "tutte le variabili sono binarie",
+        "tutte le variabili sono intere"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "3-7",
+      "chapterId": 3,
+      "number": 7,
+      "text": "Si consideri il problema: max x₁ + x₂ con vincoli x₁ ∈ {0,1}, x₂ ∈ {0,1}",
+      "options": [
+        "il problema è di programmazione non lineare",
+        "il problema è di ottimizzazione mista",
+        "il problema è di ottimizzazione booleana",
+        "il problema è di ottimizzazione continua"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "3-8",
+      "chapterId": 3,
+      "number": 8,
+      "text": "Il problema min f(x) = (x − 2)² con x ∈ ℝ, si classifica come problema di:",
+      "options": [
+        "programmazione lineare continua vincolata",
+        "programmazione non lineare continua non vincolata",
+        "programmazione non lineare intera vincolata",
+        "programmazione lineare continua non vincolata"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "3-9",
+      "chapterId": 3,
+      "number": 9,
+      "text": "Il problema min f(x₁, x₂) = (x₁ − 3)² + 2x₂ con vincoli x₁ + x₂ ≥ 4, x₁ ∈ ℝ, x₂ ∈ {0, 1}, si classifica come problema di:",
+      "options": [
+        "programmazione non lineare mista binaria vincolata",
+        "programmazione lineare mista binaria vincolata",
+        "programmazione non lineare continua vincolata",
+        "programmazione non lineare mista binaria non vincolata"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "3-10",
+      "chapterId": 3,
+      "number": 10,
+      "text": "Il problema max f(x₁, x₂) = 3x₁ + x₂ con vincoli 2x₁ + x₂ ≤ 6, x₁ ≥ 0, x₂ ≥ 0, x₁, x₂ ∈ ℤ, si classifica come problema di:",
+      "options": [
+        "programmazione lineare continua vincolata",
+        "programmazione non lineare intera vincolata",
+        "programmazione lineare intera vincolata",
+        "programmazione lineare binaria vincolata"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "4-1",
+      "chapterId": 4,
+      "number": 1,
+      "text": "Un problema di minimizzazione si dice inammissibile quando:",
+      "options": [
+        "la funzione obiettivo non è continua",
+        "esiste un solo punto ammissibile",
+        "il valore minimo non è raggiungibile",
+        "l'insieme ammissibile è vuoto"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "4-2",
+      "chapterId": 4,
+      "number": 2,
+      "text": "Per il problema di minimo min f(x) = -x² + 2 con vincolo x ∈ ℝ, la soluzione ottima e il valore ottimo sono:",
+      "options": [
+        "x* = 2,  f(x*) = -2",
+        "x* = 0,  f(x*) = 2",
+        "x* = -1,  f(x*) = 1",
+        "non ammette punto di minimo globale"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "4-3",
+      "chapterId": 4,
+      "number": 3,
+      "text": "Un problema di minimizzazione min f(x) con vincolo x ∈ S è illimitato inferiormente se:",
+      "options": [
+        "non ha soluzioni ammissibili",
+        "f(x) è costante per ogni x ∈ S",
+        "f(x) può assumere valori arbitrariamente piccoli per x ∈ S",
+        "esiste un valore L tale chef (x) ≥ L per ogni x ∈ S"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "4-4",
+      "chapterId": 4,
+      "number": 4,
+      "text": "Nel problema min f(x) = x³ con vincolo x ∈ ℝ, il problema è:",
+      "options": [
+        "ammissibile con punto di minimo globale in x* = 0",
+        "illimitato inferiormente",
+        "limitato inferiormente ma privo di punto di minimo",
+        "inammissibile"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "4-5",
+      "chapterId": 4,
+      "number": 5,
+      "text": "Un problema di minimo min f(x) con vincolo x ∈ S è limitato inferiormente ma privo di punti di minimo globale se:",
+      "options": [
+        "esiste un valore finito che è maggiore o uguale di tutti i valori di f(x) per ogni x ∈ S e non esiste alcun x ∈ S tale che f(x) ≥ f(x*) per ogni x ∈ S",
+        "esiste un valore L tale chef (x) ≥ L per ogni x ∈ S e ammette soluzione ottima",
+        "esiste un valore finito che è minore o uguale di tutti i valori di f(x) per ogni x ∈ S e che non viene realizzato da nessun punto x ∈ S",
+        "è equivalente a un problema illimitato inferiormente"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "4-6",
+      "chapterId": 4,
+      "number": 6,
+      "text": "Un problema di massimizzazione può essere trasformato in un problema di minimizzazione:",
+      "options": [
+        "mantenendo invariata la funzione obiettivo e cambiando segno ai vincoli",
+        "solo se la funzione obiettivo è quadratica",
+        "cambiando segno sia alla funzione obiettivo sia ai vincoli",
+        "cambiando segno alla funzione obiettivo e mantenendo invariati i vincoli"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "4-7",
+      "chapterId": 4,
+      "number": 7,
+      "text": "Considera il problema max f(x) = 1 - x² con vincolo -2 ≤ x ≤ 2, il problema equivalente di minimo è:",
+      "options": [
+        "min f(x) = x²-1 con vincolo -2 ≤ x ≤ 2",
+        "min f(x) = 1 - x² con vincolo -2 ≤ x ≤ 2",
+        "min f(x) = -1+x² con vincolo x ≥ 2",
+        "min f(x) = x²-1 con vincolo x ≤ -2"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "4-8",
+      "chapterId": 4,
+      "number": 8,
+      "text": "Considera il problema min f(x) con vincolo x ∈ S, il problema equivalente di massimo è:",
+      "options": [
+        "max -f(x) con vincolo x ∈ S e i valori ottimi sono uno l'opposto dell'altro",
+        "max f(x) con vincolo x ∈ S e i valori ottimi coincidono",
+        "max f(x) con vincolo x ∉ S e i valori ottimi coincidono",
+        "max -f(x) con vincolo x ≥ 0 e i valori ottimi sono uno l'opposto dell'altro"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "4-9",
+      "chapterId": 4,
+      "number": 9,
+      "text": "Dato il problema di massimo max f(x) con vincolo x ∈ S, un punto x*∈ S è punto di massimo globale se:",
+      "options": [
+        "f(x*) ≤ f(x) per ogni x ∈ S",
+        "f(x*) ≥ f(x) per ogni x ∈ S",
+        "f(x*) = f(x) per ogni x ∈ S",
+        "f(x*) &lt; f(x) per ogni x ∈ S"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "4-10",
+      "chapterId": 4,
+      "number": 10,
+      "text": "Un problema di massimo max f(x) con vincolo x ∈ S è illimitato superiormente se:",
+      "options": [
+        "non ha soluzione ottima",
+        "se comunque scelto un numero reale M&gt;0 esiste un x ∈ S tale che f(x) ≥ M",
+        "esiste un numero reale M tale che  f(x) ≥ M per ogni x ∈ S",
+        "f(x) è limitata inferiormente"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "5-1",
+      "chapterId": 5,
+      "number": 1,
+      "text": "Un punto x* ∈  S è un punto di minimo globale di f su S se:",
+      "options": [
+        "f(x*) ≤ f(x) solo per ogni x in un suo intorno sferico aperto",
+        "f(x*) ≥ f(x) per ogni x ∈ S",
+        "f(x*) ≤ f(x) per ogni x ∈ S",
+        "f(x*) = 0"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "5-2",
+      "chapterId": 5,
+      "number": 2,
+      "text": "La distanza euclidea tra due punti p, q ∈ ℝⁿ è:",
+      "options": [
+        "la somma delle differenze tra le coordinate",
+        "la norma 1 del vettore differenza",
+        "la radice quadrata della somma dei quadrati delle differenze",
+        "la distanza massima tra le coordinate"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "5-3",
+      "chapterId": 5,
+      "number": 3,
+      "text": "L'intorno sferico aperto B(x₀;ρ) di centro x₀ e raggio ρ è l'insieme dei punti che:",
+      "options": [
+        "si trovano a distanza maggiore di ρ da x₀",
+        "si trovano a distanza minore di ρ da x₀",
+        "coincidono con x₀",
+        "hanno distanza esattamente ρ da x₀"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "5-4",
+      "chapterId": 5,
+      "number": 4,
+      "text": "Un problema ha più punti di minimo globale se:",
+      "options": [
+        "è illimitato inferiormente",
+        "la funzione è strettamente crescente",
+        "i vincoli sono tutti lineari",
+        "la funzione assume lo stesso valore minimo in più punti della regione ammissibile"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "5-5",
+      "chapterId": 5,
+      "number": 5,
+      "text": "Tra le seguenti affermazioni, quella corretta è:",
+      "options": [
+        "ogni punto di minimo locale è anche un punto di minimo globale",
+        "ogni punto di minimo globale è anche un punto di minimo locale",
+        "i punti di minimo locale e globale coincidono sempre",
+        "i punti di minimo locale e globale non coincidono mai"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "5-6",
+      "chapterId": 5,
+      "number": 6,
+      "text": "L'intorno discreto Nₚ(x₀) è definito come:",
+      "options": [
+        "l'insieme dei punti con ∥x − x₀∥ₚ &lt; 1",
+        "l'insieme dei punti con ∥x − x₀∥ₚ = 1",
+        "tutti i punti di ℝⁿ",
+        "solo x₀"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "5-7",
+      "chapterId": 5,
+      "number": 7,
+      "text": "Con p=2, l'intorno discreto N₂(x₀) di centro x₀=(0,0) in ℤ² è:",
+      "options": [
+        "{(0,0)}",
+        "{(1,1), (−1,−1)}",
+        "{(1,0), (−1,0), (0,1), (0,−1)}",
+        "{(1,1), (−1,1), (1,−1), (−1,−1)}"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "5-8",
+      "chapterId": 5,
+      "number": 8,
+      "text": "In un problema discreto, un punto x̂ è un punto di minimo locale se:",
+      "options": [
+        "f(x̂) ≤ f(x) dove x sono alcuni punti casuali dell'insieme ammissibile",
+        "f(x̂) ≤ f(x) per ogni x ammissibile dell'intorno discreto di centro x̂",
+        "f(x̂) ≥ f(x) per ogni x nell'intorno sferico aperto B(x̂; ρ)",
+        "f(x̂) ≤ f(x) per ogni x nell'intorno sferico aperto B(x̂; ρ)"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "5-9",
+      "chapterId": 5,
+      "number": 9,
+      "text": "Un problema di ottimizzazione mista presenta:",
+      "options": [
+        "solo variabili intere",
+        "solo variabili intere e binarie",
+        "sia variabili continue che discrete",
+        "solo variabili binarie"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "5-10",
+      "chapterId": 5,
+      "number": 10,
+      "text": "Nei problemi di ottimizzazione mista, la definizione di punto di minimo globale:",
+      "options": [
+        "si basa su un intorno discreto",
+        "si basa su un intorno sferico aperto",
+        "non è definita",
+        "è analoga a quella dei problemi di ottimizzazione continua"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "6-1",
+      "chapterId": 6,
+      "number": 1,
+      "text": "Tra le seguenti funzioni, quella lineare è:",
+      "options": [
+        "f(x₁, x₂) = 3x₁ + 2x₂",
+        "f(x₁, x₂) = x₁² + 2x₂",
+        "f(x₁, x₂) = eˣ¹ + 2x₂",
+        "f(x₁, x₂) = 3x₁x₂"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "6-2",
+      "chapterId": 6,
+      "number": 2,
+      "text": "Le proprietà che caratterizzano una funzione lineare sono:",
+      "options": [
+        "convessità e monotonia",
+        "continuità e derivabilità",
+        "additività e omogeneità",
+        "semplicità e proporzionalità"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "6-3",
+      "chapterId": 6,
+      "number": 3,
+      "text": "La proprietà di additività per una funzione f implica che, per ogni x, y ∈ ℝⁿ, si ha:",
+      "options": [
+        "f(x + y) = f(x) + f(y)",
+        "f(x + y) = f(x)·f(y)",
+        "f(x + y) = f(x) − f(y)",
+        "f(x + y) = f(x)² + f(y)²"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "6-4",
+      "chapterId": 6,
+      "number": 4,
+      "text": "Tra le seguenti funzioni, quella NON lineare è:",
+      "options": [
+        "f(x₁, x₂) = πx₁ − 2x₂",
+        "f(x₁, x₂) = (sin 8)x₁ + 3x₂",
+        "f(x₁, x₂) = −x₁ + 5x₂",
+        "f(x₁, x₂) = x₁² + 3x₂"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "6-5",
+      "chapterId": 6,
+      "number": 5,
+      "text": "I vincoli in un problema di PL sono espressi:",
+      "options": [
+        "mediante vincoli logici",
+        "mediante funzioni costanti",
+        "mediante funzioni quadratiche",
+        "mediante equazioni o disequazioni lineari"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "6-6",
+      "chapterId": 6,
+      "number": 6,
+      "text": "La funzione f(x) = cᵀx, con vettore dei coefficienti c ∈ ℝⁿ e delle variabili x ∈ ℝⁿ, rappresenta:",
+      "options": [
+        "la somma dei quadrati delle variabili",
+        "il prodotto scalare tra il vettore dei coefficienti e quello delle variabili",
+        "una funzione non lineare",
+        "una media ponderata delle variabili con pesi i coefficienti cᵢ, i = 1,…,n"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "6-7",
+      "chapterId": 6,
+      "number": 7,
+      "text": "Tra le seguenti, quella che NON è un'ipotesi della Programmazione Lineare è:",
+      "options": [
+        "additività",
+        "proporzionalità",
+        "continuità",
+        "invariabilità"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "6-8",
+      "chapterId": 6,
+      "number": 8,
+      "text": "L'ipotesi di proporzionalità per un problema di ottimizzazione implica che:",
+      "options": [
+        "il contributo delle variabili alle funzioni del problema è dato dalla somma dei contributi di ogni singola variabile",
+        "il contributo di una variabile nelle funzioni del problema è determinato dal suo valore moltiplicato per una costante",
+        "tutte le variabili sono indipendenti",
+        "la funzione obiettivo è costante"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "6-9",
+      "chapterId": 6,
+      "number": 9,
+      "text": "Tra i seguenti problemi, quello che può essere modellato come un problema di Programmazione Lineare continua è:",
+      "options": [
+        "problema di localizzazione di impianti",
+        "problema di edge cover",
+        "problema di trasporto",
+        "problema del commesso viaggiatore"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "6-10",
+      "chapterId": 6,
+      "number": 10,
+      "text": "In un problema di miscelazione:",
+      "options": [
+        "si devono determinare le proporzioni ottimali delle componenti per ottenere un prodotto con determinate caratteristiche",
+        "si devono decidere i percorsi più brevi tra nodi",
+        "si devono allocare risorse tra diverse miscele",
+        "si deve minimizzare il tempo di produzione"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "7-1",
+      "chapterId": 7,
+      "number": 1,
+      "text": "L'obiettivo principale di un modello di allocazione ottima di risorse è:",
+      "options": [
+        "distribuire risorse limitate tra diversi impieghi",
+        "minimizzare il numero di risorse impiegate",
+        "assegnare le risorse in modo casuale",
+        "garantire la massima equità tra prodotti"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "7-2",
+      "chapterId": 7,
+      "number": 2,
+      "text": "In un problema di allocazione di risorse, se sono valide le ipotesi di proporzionalità e additività, ma non quella di continuità, il problema diventa:",
+      "options": [
+        "di Programmazione Non Lineare continua",
+        "di Programmazione Lineare continua",
+        "di Programmazione Lineare Intera",
+        "inammissibile"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "7-3",
+      "chapterId": 7,
+      "number": 3,
+      "text": "In un modello di allocazione ottima di risorse, i vincoli di capacità produttiva impongono che:",
+      "options": [
+        "i costi unitari siano uguali per tutti i prodotti",
+        "tutte le risorse siano utilizzate interamente",
+        "le quantità prodotte siano intere",
+        "il consumo totale di ciascuna risorsa non superi la disponibilità massima di quella risorsa"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "7-4",
+      "chapterId": 7,
+      "number": 4,
+      "text": "Indicare quale delle seguenti affermazioni è vera in un modello di allocazione ottima di risorse concorrenti:",
+      "options": [
+        "le risorse concorrenti possono essere sostituite tra loro nella produzione di ogni bene",
+        "le risorse concorrenti concorrono tutte alla produzione di ciascun bene, anche in misura diversa",
+        "le risorse concorrenti concorrono tutte sempre con la stessa quantità alla produzione di ogni bene",
+        "si può scegliere una o più risorse tra le risorse concorrenti per produrre un bene"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "7-5",
+      "chapterId": 7,
+      "number": 5,
+      "text": "In un modello di allocazione di risorse alternative, la variabile decisionale xᵢⱼ (associata alla risorsa Rᵢ e al prodotto Pⱼ) rappresenta:",
+      "options": [
+        "la quantità totale prodotta del bene Pⱼ utilizzando tutte le risorse",
+        "la quantità del bene Pⱼ prodotta utilizzando la risorsa Rᵢ",
+        "la disponibilità massima della risorsa Rᵢ",
+        "la quantità di risorsa Rᵢ necessaria per produrre un'unità del bene Pⱼ"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "7-6",
+      "chapterId": 7,
+      "number": 6,
+      "text": "Le risorse concorrenti si differenziano da quelle alternative perché:",
+      "options": [
+        "le risorse concorrenti non sono sostituibili tra loro nella produzione di un bene, mentre le alternative si",
+        "le alternative devono essere impiegate tutte nella produzione di un bene, le concorrenti no",
+        "le risorse alternative sono sempre più costose",
+        "le risorse concorrenti si applicano solo ai servizi"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "7-7",
+      "chapterId": 7,
+      "number": 7,
+      "text": "In un modello di allocazione ottima con m risorse alternative e n prodotti, la quantità complessiva da produrre di un bene Pⱼ si rappresenta come:",
+      "options": [
+        "xⱼ",
+        "∑ᵢ₌₁ᵐ xᵢⱼ = x₁ⱼ + … + xₘⱼ",
+        "∑ⱼ₌₁ⁿ xᵢⱼ = xᵢ₁ + … + xᵢₙ",
+        "xᵢⱼ"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "7-8",
+      "chapterId": 7,
+      "number": 8,
+      "text": "In un modello di allocazione di risorse concorrenti, una volta determinata la quantità da produrre di ogni prodotto, i consumi delle risorse:",
+      "options": [
+        "devono essere calcolati statisticamente",
+        "dipendono in modo non lineare dai tassi di consumo delle risorse per i prodotti",
+        "sono univocamente determinati attraverso i tassi di consumo delle risorse per i prodotti",
+        "possono essere liberamente scelti"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "7-9",
+      "chapterId": 7,
+      "number": 9,
+      "text": "Un modello multi-plant rappresenta:",
+      "options": [
+        "un modelo con più impianti, in cui vengono allocate le risorse a priori ai singoli impianti",
+        "un modello con più prodotti ma un solo impianto",
+        "un modello in cui si deve pianificare la produzione di beni tra diversi impianti",
+        "un modello senza vincoli di capacità"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "7-10",
+      "chapterId": 7,
+      "number": 10,
+      "text": "I modelli multi-periodo rispetto al modello base di allocazione di risorse:",
+      "options": [
+        "considerano più periodi di pianificazione e la possibilità di scorte",
+        "trascurano la capacità delle risorse nel tempo",
+        "ottimizzano un solo periodo con risorse infinite",
+        "fissano le quantità prodotte a priori"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "8-1",
+      "chapterId": 8,
+      "number": 1,
+      "text": "Le origini in un modello di trasporto sono:",
+      "options": [
+        "i luoghi di produzione o spedizione",
+        "i costi unitari di trasporto",
+        "i magazzini di deposito",
+        "i clienti che ricevono la merce"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "8-2",
+      "chapterId": 8,
+      "number": 2,
+      "text": "L'ipotesi di bilanciamento del modello di trasporto classico richiede che:",
+      "options": [
+        "il numero di origini eguagli il numero di destinazioni",
+        "la somma totale delle disponibilità uguagli la somma totale delle richieste",
+        "le destinazioni superino in numero le origini",
+        "la somma totale delle disponibilità sia maggiore della somma totale delle richieste"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "8-3",
+      "chapterId": 8,
+      "number": 3,
+      "text": "In un modello di trasporto con origini Oᵢ e destinazioni Dⱼ, la variabile xᵢⱼ rappresenta:",
+      "options": [
+        "il costo unitario di spedizione tra l'origine Oᵢ e la destinazione Dⱼ",
+        "la distanza tra l'origine Oᵢ e la destinazione Dⱼ",
+        "se viene effettuata o meno la spedizione dall'origine Oᵢ alla destinazione Dⱼ",
+        "la quantità di merce da spedire dall'origine Oᵢ alla destinazione Dⱼ"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "8-4",
+      "chapterId": 8,
+      "number": 4,
+      "text": "In un modello di trasporto con origini Oᵢ  e disponibilità aᵢ, i vincoli di origine impongono che:",
+      "options": [
+        "le variabili siano non negative",
+        "ogni destinazione riceva la quantità richiesta",
+        "la somma delle quantità di merce spedite da ciascuna origine alle destinazioni uguagli la disponibilità aᵢ dell'origine",
+        "la quantità di merce aᵢ disponibile in ciascuna origine venga interamente spedita ad una sola destinazione"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "8-5",
+      "chapterId": 8,
+      "number": 5,
+      "text": "La formulazione generale di modello di trasporto con m origini e n destinazioni ha:",
+      "options": [
+        "mn variabili e m+n vincoli",
+        "m+n variabili e mn vincoli",
+        "m+n variabili e mn+m+n vincoli",
+        "mn variabili e m+n+mn vincoli"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "8-6",
+      "chapterId": 8,
+      "number": 6,
+      "text": "In un problema di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, l'esistenza di una soluzione ammissibile è garantita dalla condizione:",
+      "options": [
+        "∑ᵢ aᵢ ≠ ∑ⱼ bⱼ",
+        "∑ᵢ aᵢ &lt; ∑ⱼ bⱼ",
+        "∑ᵢ aᵢ = ∑ⱼ bⱼ",
+        "∑ᵢ aᵢ &gt; ∑ⱼ bⱼ"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "8-7",
+      "chapterId": 8,
+      "number": 7,
+      "text": "Un problema di assegnamento, per il teorema di interezza:",
+      "options": [
+        "può essere risolto solo con algoritmi per programmazione lineare intera",
+        "può essere risolto con il metodo del simplesso",
+        "può essere risolto efficientemente con enumerazione esplicita",
+        "richiede vincoli di interezza per garantire soluzioni ottime intere"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "8-8",
+      "chapterId": 8,
+      "number": 8,
+      "text": "Per rendere bilanciato un modello di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, e con disponibilità maggiore della richiesta, si introduce una destinazione fittizia D₀ con costi di trasporto da tutte le origini verso tale destinazione:",
+      "options": [
+        "cᵢ₀ = +∞",
+        "cᵢ₀ = 1",
+        "cᵢ₀ = 0",
+        "cᵢ₀ = −1"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "8-9",
+      "chapterId": 8,
+      "number": 9,
+      "text": "In un modello di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, se si ammettono giacenze nelle destinazioni, i vincoli di destinazione diventano:",
+      "options": [
+        "∑ᵢ xᵢⱼ ≤ bⱼ",
+        "∑ᵢ xᵢⱼ ≥ bⱼ",
+        "∑ᵢ xᵢⱼ = bⱼ",
+        "∑ⱼ xᵢⱼ = aᵢ"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "9-1",
+      "chapterId": 9,
+      "number": 1,
+      "text": "In un modello di allocazione con risorse concorrenti, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ e bᵢ disponibilità della risorsa Rᵢ, il vincolo di disponibilità della risorsa Rᵢ è:",
+      "options": [
+        "∑ⱼ aᵢⱼ xⱼ ≤ bᵢ",
+        "∑ᵢ aᵢⱼ xⱼ ≤ bⱼ",
+        "∑ⱼ aᵢⱼ xᵢⱼ ≤ bᵢ",
+        "∑ⱼ xⱼ ≤ aᵢ bᵢ"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "9-2",
+      "chapterId": 9,
+      "number": 2,
+      "text": "In un modello di allocazione con risorse alternative, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, la quantità totale da produrre del prodotto Pⱼ è:",
+      "options": [
+        "xᵢⱼ",
+        "∑ᵢ xᵢⱼ",
+        "xⱼ",
+        "∑ⱼ xᵢⱼ"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "9-3",
+      "chapterId": 9,
+      "number": 3,
+      "text": "In un modello di allocazione con risorse concorrenti con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con cⱼ ricavo unitario del prodotto Pⱼ, la funzione obiettivo è:",
+      "options": [
+        "max ∑ⱼ cⱼ",
+        "max ∑ⱼ cⱼ ∑ᵢ xᵢⱼ",
+        "min ∑ⱼ cⱼ xⱼ",
+        "max ∑ⱼ cⱼ xⱼ"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "9-4",
+      "chapterId": 9,
+      "number": 4,
+      "text": "In un modello di allocazione con risorse alternative con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, se il prodotto Pₖ non può superare l'80% della produzione totale quale vincolo è corretto:",
+      "options": [
+        "xₖ ≤ 0.8 ∑ᵢ ∑ⱼ xᵢⱼ",
+        "∑ᵢ xᵢₖ ≤ 0.8 ∑ᵢ ∑ⱼ xᵢⱼ",
+        "xₖ ≤ 0.8 ∑ⱼ xⱼ",
+        "∑ᵢ xᵢₖ ≤ 0.8 ∑ⱼ xₖⱼ"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "9-5",
+      "chapterId": 9,
+      "number": 5,
+      "text": "In un modello di allocazione con risorse alternative, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ, per imporre un limite inferiore lⱼ e uno superiore uⱼ sulla quantità totale da realizzare del prodotto Pⱼ, il vincolo corretto è:",
+      "options": [
+        "lⱼ ≤ xⱼ ≤ uⱼ",
+        "lⱼ ≤ ∑ᵢ xᵢⱼ ≤ uⱼ",
+        "lⱼ ≤ xᵢⱼ ≤ uⱼ",
+        "lⱼ ≤ ∑ᵢ aᵢⱼ xᵢⱼ ≤ uⱼ"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "9-6",
+      "chapterId": 9,
+      "number": 6,
+      "text": "In un modello di allocazione con risorse concorrenti e in uno di risorse alternative, entrambi con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, i vincoli di disponibilità delle risorse sono rispettivamente in quantità:",
+      "options": [
+        "m e n",
+        "m e m",
+        "m e mn",
+        "mn e mn"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "9-7",
+      "chapterId": 9,
+      "number": 7,
+      "text": "In un modello di trasporto bilanciato, con m origini Oᵢ, i = 1,…,m, aventi disponibilità aᵢ e n destinazioni Dⱼ, j = 1,…,n, con richiesta bⱼ, il vincolo di origine per Oᵢ è:",
+      "options": [
+        "∑ⱼ xᵢⱼ = aᵢ",
+        "∑ⱼ xⱼ = aᵢ",
+        "∑ⱼ xᵢⱼ ≤ bⱼ",
+        "xᵢⱼ = aⱼ"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "9-8",
+      "chapterId": 9,
+      "number": 8,
+      "text": "In un modello di trasporto, con m origini Oᵢ, i = 1,…,m, aventi disponibilità aᵢ e n destinazioni Dⱼ, j = 1,…,n, con richieste bⱼ, il vincolo di destinazione per Dⱼ è:",
+      "options": [
+        "∑ᵢ xᵢ = bⱼ",
+        "∑ⱼ xᵢⱼ = bⱼ",
+        "xᵢⱼ + xⱼᵢ = bⱼ",
+        "∑ᵢ xᵢⱼ = bⱼ"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "9-9",
+      "chapterId": 9,
+      "number": 9,
+      "text": "In un modello di trasporto, con m origini Oᵢ, i = 1,…,m, e n destinazioni Dⱼ, j = 1,…,n, e con cᵢⱼ costo unitario associato alla rotta (Oᵢ, Dⱼ), la funzione obiettivo standard è:",
+      "options": [
+        "min ∑ᵢ cᵢⱼ xᵢ",
+        "min ∑ⱼ cᵢⱼ xⱼ",
+        "min ∑ᵢ∑ⱼ cᵢⱼ xᵢⱼ",
+        "min ∑ᵢ cᵢⱼ"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "9-10",
+      "chapterId": 9,
+      "number": 10,
+      "text": "Un problema di trasporto con disponibilità aᵢ nelle origini Oᵢ, i = 1,…,m, e richieste bⱼ nelle destinazioni Dⱼ, j = 1,…,n, è bilanciato quando:",
+      "options": [
+        "ogni origine spedisce tutta la sua quantità disponibile a una sola destinazione, e ogni destinazione riceve l'intera quantità richiesta da una sola origine, quindi c'è una corrispondenza biunivoca tra origini e destinazioni",
+        "∑ᵢ aᵢ ≥ ∑ⱼ bⱼ",
+        "∑ᵢ aᵢ = ∑ⱼ bⱼ",
+        "ogni origine spedisce la stessa quantità di merce"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    }
+  ]
+}
