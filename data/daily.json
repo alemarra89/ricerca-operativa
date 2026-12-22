@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-22",
+      "createdAt": "2026-12-22T17:18:03.671Z",
+      "datasetVersion": "4a2385ed4d4eccfa",
+      "questions": [
+        {
+          "id": "3-7",
+          "chapterId": 3,
+          "number": 7,
+          "text": "Si consideri il problema: max x₁ + x₂ con vincoli x₁ ∈ {0,1}, x₂ ∈ {0,1}",
+          "options": [
+            "il problema è di programmazione non lineare",
+            "il problema è di ottimizzazione mista",
+            "il problema è di ottimizzazione booleana",
+            "il problema è di ottimizzazione continua"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "3-8",
+          "chapterId": 3,
+          "number": 8,
+          "text": "Il problema min f(x) = (x − 2)² con x ∈ ℝ, si classifica come problema di:",
+          "options": [
+            "programmazione lineare continua vincolata",
+            "programmazione non lineare continua non vincolata",
+            "programmazione non lineare intera vincolata",
+            "programmazione lineare continua non vincolata"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "1-1",
+          "chapterId": 1,
+          "number": 1,
+          "text": "La Ricerca Operativa si propone di:",
+          "options": [
+            "supportare scientificamente problemi di decisione in sistemi complessi",
+            "semplificare problemi teorici senza applicazioni",
+            "basarsi esclusivamente sull'esperienza e sul buon senso",
+            "applicare modelli senza necessità di validazione nella realtà"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "6-1",
+          "chapterId": 6,
+          "number": 1,
+          "text": "Tra le seguenti funzioni, quella lineare è:",
+          "options": [
+            "f(x₁, x₂) = 3x₁ + 2x₂",
+            "f(x₁, x₂) = x₁² + 2x₂",
+            "f(x₁, x₂) = eˣ¹ + 2x₂",
+            "f(x₁, x₂) = 3x₁x₂"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "8-8",
+          "chapterId": 8,
+          "number": 8,
+          "text": "Per rendere bilanciato un modello di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, e con disponibilità maggiore della richiesta, si introduce una destinazione fittizia D₀ con costi di trasporto da tutte le origini verso tale destinazione:",
+          "options": [
+            "cᵢ₀ = +∞",
+            "cᵢ₀ = 1",
+            "cᵢ₀ = 0",
+            "cᵢ₀ = −1"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "3-3",
+          "chapterId": 3,
+          "number": 3,
+          "text": "L'insieme ammissibile di un problema di Ottimizzazione è:",
+          "options": [
+            "l'insieme dei vincoli ridondanti",
+            "l'insieme dei valori della funzione obiettivo",
+            "l'insieme delle possibili soluzioni che rispettano i vincoli",
+            "l'insieme dei dati sperimentali raccolti"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "2-10",
+          "chapterId": 2,
+          "number": 10,
+          "text": "Il termine per il valore minimo ottenibile della funzione obiettivo in un problema di minimizzazione è:",
+          "options": [
+            "soluzione ottima",
+            "istanza ottima",
+            "valore limite",
+            "valore ottimo"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "6-5",
+          "chapterId": 6,
+          "number": 5,
+          "text": "I vincoli in un problema di PL sono espressi:",
+          "options": [
+            "mediante vincoli logici",
+            "mediante funzioni costanti",
+            "mediante funzioni quadratiche",
+            "mediante equazioni o disequazioni lineari"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "4-5",
+          "chapterId": 4,
+          "number": 5,
+          "text": "Un problema di minimo min f(x) con vincolo x ∈ S è limitato inferiormente ma privo di punti di minimo globale se:",
+          "options": [
+            "esiste un valore finito che è maggiore o uguale di tutti i valori di f(x) per ogni x ∈ S e non esiste alcun x ∈ S tale che f(x) ≥ f(x*) per ogni x ∈ S",
+            "esiste un valore L tale chef (x) ≥ L per ogni x ∈ S e ammette soluzione ottima",
+            "esiste un valore finito che è minore o uguale di tutti i valori di f(x) per ogni x ∈ S e che non viene realizzato da nessun punto x ∈ S",
+            "è equivalente a un problema illimitato inferiormente"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "6-7",
+          "chapterId": 6,
+          "number": 7,
+          "text": "Tra le seguenti, quella che NON è un'ipotesi della Programmazione Lineare è:",
+          "options": [
+            "additività",
+            "proporzionalità",
+            "continuità",
+            "invariabilità"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "createdAt": "2026-12-21T22:05:39.593Z",
       "datasetVersion": "4a2385ed4d4eccfa",
