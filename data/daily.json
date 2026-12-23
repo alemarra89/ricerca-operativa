@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-23",
+      "createdAt": "2026-12-23T16:55:49.026Z",
+      "datasetVersion": "4a2385ed4d4eccfa",
+      "questions": [
+        {
+          "id": "4-9",
+          "chapterId": 4,
+          "number": 9,
+          "text": "Dato il problema di massimo max f(x) con vincolo x ∈ S, un punto x*∈ S è punto di massimo globale se:",
+          "options": [
+            "f(x*) ≤ f(x) per ogni x ∈ S",
+            "f(x*) ≥ f(x) per ogni x ∈ S",
+            "f(x*) = f(x) per ogni x ∈ S",
+            "f(x*) &lt; f(x) per ogni x ∈ S"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "7-9",
+          "chapterId": 7,
+          "number": 9,
+          "text": "Un modello multi-plant rappresenta:",
+          "options": [
+            "un modelo con più impianti, in cui vengono allocate le risorse a priori ai singoli impianti",
+            "un modello con più prodotti ma un solo impianto",
+            "un modello in cui si deve pianificare la produzione di beni tra diversi impianti",
+            "un modello senza vincoli di capacità"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "4-3",
+          "chapterId": 4,
+          "number": 3,
+          "text": "Un problema di minimizzazione min f(x) con vincolo x ∈ S è illimitato inferiormente se:",
+          "options": [
+            "non ha soluzioni ammissibili",
+            "f(x) è costante per ogni x ∈ S",
+            "f(x) può assumere valori arbitrariamente piccoli per x ∈ S",
+            "esiste un valore L tale chef (x) ≥ L per ogni x ∈ S"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "6-10",
+          "chapterId": 6,
+          "number": 10,
+          "text": "In un problema di miscelazione:",
+          "options": [
+            "si devono determinare le proporzioni ottimali delle componenti per ottenere un prodotto con determinate caratteristiche",
+            "si devono decidere i percorsi più brevi tra nodi",
+            "si devono allocare risorse tra diverse miscele",
+            "si deve minimizzare il tempo di produzione"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "9-4",
+          "chapterId": 9,
+          "number": 4,
+          "text": "In un modello di allocazione con risorse alternative con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, se il prodotto Pₖ non può superare l'80% della produzione totale quale vincolo è corretto:",
+          "options": [
+            "xₖ ≤ 0.8 ∑ᵢ ∑ⱼ xᵢⱼ",
+            "∑ᵢ xᵢₖ ≤ 0.8 ∑ᵢ ∑ⱼ xᵢⱼ",
+            "xₖ ≤ 0.8 ∑ⱼ xⱼ",
+            "∑ᵢ xᵢₖ ≤ 0.8 ∑ⱼ xₖⱼ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "8-2",
+          "chapterId": 8,
+          "number": 2,
+          "text": "L'ipotesi di bilanciamento del modello di trasporto classico richiede che:",
+          "options": [
+            "il numero di origini eguagli il numero di destinazioni",
+            "la somma totale delle disponibilità uguagli la somma totale delle richieste",
+            "le destinazioni superino in numero le origini",
+            "la somma totale delle disponibilità sia maggiore della somma totale delle richieste"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "5-5",
+          "chapterId": 5,
+          "number": 5,
+          "text": "Tra le seguenti affermazioni, quella corretta è:",
+          "options": [
+            "ogni punto di minimo locale è anche un punto di minimo globale",
+            "ogni punto di minimo globale è anche un punto di minimo locale",
+            "i punti di minimo locale e globale coincidono sempre",
+            "i punti di minimo locale e globale non coincidono mai"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "3-1",
+          "chapterId": 3,
+          "number": 1,
+          "text": "Gli elementi fondamentali di un problema di Ottimizzazione sono:",
+          "options": [
+            "dataset e parametri di simulazione",
+            "condizioni iniziali, soluzioni approssimate, algoritmi di ricerca",
+            "derivate, integrali, limiti",
+            "variabili decisionali, funzione obiettivo, vincoli"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "1-6",
+          "chapterId": 1,
+          "number": 6,
+          "text": "La funzione obiettivo in un modello di ottimizzazione serve a:",
+          "options": [
+            "rappresentare le incognite del problema",
+            "esprimere il criterio da ottimizzare",
+            "elencare i dati disponibili",
+            "imporre i vincoli del problema"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "4-10",
+          "chapterId": 4,
+          "number": 10,
+          "text": "Un problema di massimo max f(x) con vincolo x ∈ S è illimitato superiormente se:",
+          "options": [
+            "non ha soluzione ottima",
+            "se comunque scelto un numero reale M&gt;0 esiste un x ∈ S tale che f(x) ≥ M",
+            "esiste un numero reale M tale che  f(x) ≥ M per ogni x ∈ S",
+            "f(x) è limitata inferiormente"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "createdAt": "2026-12-22T17:18:03.671Z",
       "datasetVersion": "4a2385ed4d4eccfa",
