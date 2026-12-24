@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-24",
+      "createdAt": "2026-12-24T16:54:16.234Z",
+      "datasetVersion": "4a2385ed4d4eccfa",
+      "questions": [
+        {
+          "id": "9-9",
+          "chapterId": 9,
+          "number": 9,
+          "text": "In un modello di trasporto, con m origini Oᵢ, i = 1,…,m, e n destinazioni Dⱼ, j = 1,…,n, e con cᵢⱼ costo unitario associato alla rotta (Oᵢ, Dⱼ), la funzione obiettivo standard è:",
+          "options": [
+            "min ∑ᵢ cᵢⱼ xᵢ",
+            "min ∑ⱼ cᵢⱼ xⱼ",
+            "min ∑ᵢ∑ⱼ cᵢⱼ xᵢⱼ",
+            "min ∑ᵢ cᵢⱼ"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "2-3",
+          "chapterId": 2,
+          "number": 3,
+          "text": "La differenza tra modello parametrico e modello numerico è che:",
+          "options": [
+            "il modello parametrico descrive una famiglia di problemi, mentre il modello numerico riguarda un solo caso specifico",
+            "il modello numerico è espresso in forma simbolica, il parametrico in forma numerica",
+            "il modello numerico definisce la struttura logica del problema, mentre il modello parametrico riguarda un solo caso specifico",
+            "il modello parametrico può essere risolto direttamente da un solutore"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "4-9",
+          "chapterId": 4,
+          "number": 9,
+          "text": "Dato il problema di massimo max f(x) con vincolo x ∈ S, un punto x*∈ S è punto di massimo globale se:",
+          "options": [
+            "f(x*) ≤ f(x) per ogni x ∈ S",
+            "f(x*) ≥ f(x) per ogni x ∈ S",
+            "f(x*) = f(x) per ogni x ∈ S",
+            "f(x*) &lt; f(x) per ogni x ∈ S"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "4-6",
+          "chapterId": 4,
+          "number": 6,
+          "text": "Un problema di massimizzazione può essere trasformato in un problema di minimizzazione:",
+          "options": [
+            "mantenendo invariata la funzione obiettivo e cambiando segno ai vincoli",
+            "solo se la funzione obiettivo è quadratica",
+            "cambiando segno sia alla funzione obiettivo sia ai vincoli",
+            "cambiando segno alla funzione obiettivo e mantenendo invariati i vincoli"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "1-7",
+          "chapterId": 1,
+          "number": 7,
+          "text": "Quando si parla di modello generalizzabile si intende un modello che:",
+          "options": [
+            "è costruito usando relazioni dipendenti dai dati osservati in un caso particolare",
+            "si basa su funzioni complesse e non lineari",
+            "è definito attraverso relazioni indipendenti dai valori specifici dei dati",
+            "può essere risolto solo con software commerciali avanzati"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "5-8",
+          "chapterId": 5,
+          "number": 8,
+          "text": "In un problema discreto, un punto x̂ è un punto di minimo locale se:",
+          "options": [
+            "f(x̂) ≤ f(x) dove x sono alcuni punti casuali dell'insieme ammissibile",
+            "f(x̂) ≤ f(x) per ogni x ammissibile dell'intorno discreto di centro x̂",
+            "f(x̂) ≥ f(x) per ogni x nell'intorno sferico aperto B(x̂; ρ)",
+            "f(x̂) ≤ f(x) per ogni x nell'intorno sferico aperto B(x̂; ρ)"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "4-1",
+          "chapterId": 4,
+          "number": 1,
+          "text": "Un problema di minimizzazione si dice inammissibile quando:",
+          "options": [
+            "la funzione obiettivo non è continua",
+            "esiste un solo punto ammissibile",
+            "il valore minimo non è raggiungibile",
+            "l'insieme ammissibile è vuoto"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "9-1",
+          "chapterId": 9,
+          "number": 1,
+          "text": "In un modello di allocazione con risorse concorrenti, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ e bᵢ disponibilità della risorsa Rᵢ, il vincolo di disponibilità della risorsa Rᵢ è:",
+          "options": [
+            "∑ⱼ aᵢⱼ xⱼ ≤ bᵢ",
+            "∑ᵢ aᵢⱼ xⱼ ≤ bⱼ",
+            "∑ⱼ aᵢⱼ xᵢⱼ ≤ bᵢ",
+            "∑ⱼ xⱼ ≤ aᵢ bᵢ"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "6-10",
+          "chapterId": 6,
+          "number": 10,
+          "text": "In un problema di miscelazione:",
+          "options": [
+            "si devono determinare le proporzioni ottimali delle componenti per ottenere un prodotto con determinate caratteristiche",
+            "si devono decidere i percorsi più brevi tra nodi",
+            "si devono allocare risorse tra diverse miscele",
+            "si deve minimizzare il tempo di produzione"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "3-9",
+          "chapterId": 3,
+          "number": 9,
+          "text": "Il problema min f(x₁, x₂) = (x₁ − 3)² + 2x₂ con vincoli x₁ + x₂ ≥ 4, x₁ ∈ ℝ, x₂ ∈ {0, 1}, si classifica come problema di:",
+          "options": [
+            "programmazione non lineare mista binaria vincolata",
+            "programmazione lineare mista binaria vincolata",
+            "programmazione non lineare continua vincolata",
+            "programmazione non lineare mista binaria non vincolata"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "createdAt": "2026-12-23T16:55:49.026Z",
       "datasetVersion": "4a2385ed4d4eccfa",
