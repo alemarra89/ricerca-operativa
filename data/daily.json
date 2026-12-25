@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-25",
+      "createdAt": "2026-12-25T16:55:25.782Z",
+      "datasetVersion": "4a2385ed4d4eccfa",
+      "questions": [
+        {
+          "id": "1-6",
+          "chapterId": 1,
+          "number": 6,
+          "text": "La funzione obiettivo in un modello di ottimizzazione serve a:",
+          "options": [
+            "rappresentare le incognite del problema",
+            "esprimere il criterio da ottimizzare",
+            "elencare i dati disponibili",
+            "imporre i vincoli del problema"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "8-2",
+          "chapterId": 8,
+          "number": 2,
+          "text": "L'ipotesi di bilanciamento del modello di trasporto classico richiede che:",
+          "options": [
+            "il numero di origini eguagli il numero di destinazioni",
+            "la somma totale delle disponibilità uguagli la somma totale delle richieste",
+            "le destinazioni superino in numero le origini",
+            "la somma totale delle disponibilità sia maggiore della somma totale delle richieste"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "3-8",
+          "chapterId": 3,
+          "number": 8,
+          "text": "Il problema min f(x) = (x − 2)² con x ∈ ℝ, si classifica come problema di:",
+          "options": [
+            "programmazione lineare continua vincolata",
+            "programmazione non lineare continua non vincolata",
+            "programmazione non lineare intera vincolata",
+            "programmazione lineare continua non vincolata"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "5-2",
+          "chapterId": 5,
+          "number": 2,
+          "text": "La distanza euclidea tra due punti p, q ∈ ℝⁿ è:",
+          "options": [
+            "la somma delle differenze tra le coordinate",
+            "la norma 1 del vettore differenza",
+            "la radice quadrata della somma dei quadrati delle differenze",
+            "la distanza massima tra le coordinate"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "8-7",
+          "chapterId": 8,
+          "number": 7,
+          "text": "Un problema di assegnamento, per il teorema di interezza:",
+          "options": [
+            "può essere risolto solo con algoritmi per programmazione lineare intera",
+            "può essere risolto con il metodo del simplesso",
+            "può essere risolto efficientemente con enumerazione esplicita",
+            "richiede vincoli di interezza per garantire soluzioni ottime intere"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "4-4",
+          "chapterId": 4,
+          "number": 4,
+          "text": "Nel problema min f(x) = x³ con vincolo x ∈ ℝ, il problema è:",
+          "options": [
+            "ammissibile con punto di minimo globale in x* = 0",
+            "illimitato inferiormente",
+            "limitato inferiormente ma privo di punto di minimo",
+            "inammissibile"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "4-5",
+          "chapterId": 4,
+          "number": 5,
+          "text": "Un problema di minimo min f(x) con vincolo x ∈ S è limitato inferiormente ma privo di punti di minimo globale se:",
+          "options": [
+            "esiste un valore finito che è maggiore o uguale di tutti i valori di f(x) per ogni x ∈ S e non esiste alcun x ∈ S tale che f(x) ≥ f(x*) per ogni x ∈ S",
+            "esiste un valore L tale chef (x) ≥ L per ogni x ∈ S e ammette soluzione ottima",
+            "esiste un valore finito che è minore o uguale di tutti i valori di f(x) per ogni x ∈ S e che non viene realizzato da nessun punto x ∈ S",
+            "è equivalente a un problema illimitato inferiormente"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "9-5",
+          "chapterId": 9,
+          "number": 5,
+          "text": "In un modello di allocazione con risorse alternative, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ, per imporre un limite inferiore lⱼ e uno superiore uⱼ sulla quantità totale da realizzare del prodotto Pⱼ, il vincolo corretto è:",
+          "options": [
+            "lⱼ ≤ xⱼ ≤ uⱼ",
+            "lⱼ ≤ ∑ᵢ xᵢⱼ ≤ uⱼ",
+            "lⱼ ≤ xᵢⱼ ≤ uⱼ",
+            "lⱼ ≤ ∑ᵢ aᵢⱼ xᵢⱼ ≤ uⱼ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "7-3",
+          "chapterId": 7,
+          "number": 3,
+          "text": "In un modello di allocazione ottima di risorse, i vincoli di capacità produttiva impongono che:",
+          "options": [
+            "i costi unitari siano uguali per tutti i prodotti",
+            "tutte le risorse siano utilizzate interamente",
+            "le quantità prodotte siano intere",
+            "il consumo totale di ciascuna risorsa non superi la disponibilità massima di quella risorsa"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "9-2",
+          "chapterId": 9,
+          "number": 2,
+          "text": "In un modello di allocazione con risorse alternative, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, la quantità totale da produrre del prodotto Pⱼ è:",
+          "options": [
+            "xᵢⱼ",
+            "∑ᵢ xᵢⱼ",
+            "xⱼ",
+            "∑ⱼ xᵢⱼ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "createdAt": "2026-12-24T16:54:16.234Z",
       "datasetVersion": "4a2385ed4d4eccfa",
