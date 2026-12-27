@@ -1,6 +1,6 @@
 {
-  "version": "4a2385ed4d4eccfa",
-  "fetchedAt": "2026-12-26T15:57:55.016Z",
+  "version": "3a10b28942b8aa28",
+  "fetchedAt": "2026-12-27T16:43:22.990Z",
   "source": {
     "spreadsheetId": "1s_dlpCpsg91xXp7AvCzCbTqwTKY8bmy0d5bGmrsjqw0",
     "sheetId": 968179977,
@@ -83,9 +83,9 @@
     {
       "id": 10,
       "title": "Capitolo 10",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
@@ -1422,6 +1422,146 @@
         "ogni origine spedisce la stessa quantità di merce"
       ],
       "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "10-1",
+      "chapterId": 10,
+      "number": 1,
+      "text": "Nei modelli di miscelazione, l'obiettivo principale è:",
+      "options": [
+        "combinare risorse per ottenere un prodotto con determinate caratteristiche a costo minimo",
+        "miscelare le risorse in modo da produrre la quantità massima di miscela possibile",
+        "massimizzare l'utilizzo delle risorse indipendentemente dai vincoli di qualità",
+        "ripartire le risorse tra diversi impieghi minimizzando il costo"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "10-2",
+      "chapterId": 10,
+      "number": 2,
+      "text": "La differenza principale tra un modello di miscelazione e un modello di allocazione ottima di risorse è:",
+      "options": [
+        "non c'è, sono due modi diversi di modellare lo stesso problema decisionale",
+        "nei modelli di miscelazione si ripartiscono risorse tra diverse miscele, nei modelli di allocazione si combinano risorse per creare un unico prodotto finale",
+        "i modelli di miscelazione sono quadratici, quelli di allocazione lineari",
+        "nei modelli di miscelazione si combinano risorse per ottenere un solo prodotto finale, nei modelli di allocazione le risorse vengono distribuite tra più prodotti diversi"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "10-3",
+      "chapterId": 10,
+      "number": 3,
+      "text": "In un modello di miscelazione con sostanze e componenti, le variabili rappresentano:",
+      "options": [
+        "la qualità di ogni sostanza",
+        "il costo unitario di ogni sostanza",
+        "la quantità minima di ogni componente richiesta nella miscela",
+        "la quantità di ogni sostanza da utilizzare nella miscela"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "10-4",
+      "chapterId": 10,
+      "number": 4,
+      "text": "La funzione obiettivo dei modelli di miscelazione è tipicamente:",
+      "options": [
+        "una funzione di utilità",
+        "una funzione quadratica",
+        "la somma dei prodotti tra i costi unitari delle sostanze e le rispettive quantità",
+        "la somma dei prodotti tra i profitti dei componenti e le rispettive quantità"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "10-5",
+      "chapterId": 10,
+      "number": 5,
+      "text": "In un modello di miscelazione, i vincoli di qualità minima impongono che:",
+      "options": [
+        "il costo della miscela sia inferiore a una soglia prefissata",
+        "le quantità dei componenti all'interno della miscela finale siano tutte uguali",
+        "la quantità totale di ciascun componente nella miscela sia almeno pari a un valore minimo",
+        "ogni componente sia utilizzato nella miscela finale al massimo livello possibile"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "10-6",
+      "chapterId": 10,
+      "number": 6,
+      "text": "Un modello di miscelazione in cui c∈ℝⁿ rappresenta il vettore dei costi, b∈ℝᵐ il vettore dei termini noti, x∈ℝⁿ il vettore delle variabili e A∈ℝᵐˣⁿ la matrice dei vincoli, nella forma matriciale standard si scrive:",
+      "options": [
+        "min cᵀx s.t. Ax ≥ b, x ≥ 0",
+        "min cᵀx s.t. xA ≤ b, x ≥ 0",
+        "min bᵀx s.t. Ax ≤ c, x ≥ 0",
+        "max cᵀx s.t. Ax ≤ b, x ≥ 0"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "10-7",
+      "chapterId": 10,
+      "number": 7,
+      "text": "In un modello di miscelazione con n sostanze Sⱼ e m componenti Cᵢ, un vincolo di limitazione xⱼ ≤ uⱼ indica che:",
+      "options": [
+        "la sostanza Sⱼ non può superare la quantità uⱼ nella miscela finale",
+        "la sostanza Sⱼ deve essere usata almeno in quantità uⱼ nella miscela finale",
+        "la sostanza Sⱼ ha un costo massimo pari a uⱼ",
+        "la sostanza Sⱼ deve contenere al massimo uⱼ quantità di componente"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "10-8",
+      "chapterId": 10,
+      "number": 8,
+      "text": "In un modello di miscelazione con n sostanze Sⱼ e m componenti Cᵢ, con aᵢⱼ che indica la quantità di Cᵢ presente in Sⱼ, i vincoli del tipo ∑ⱼ aᵢⱼxⱼ ≤ dᵢ servono a:",
+      "options": [
+        "imporre quantità massime per l'utilizzo della sostanza Sⱼ nella miscela finale",
+        "garantire quantità massime per il componente Cᵢ nella miscela finale",
+        "imporre vincoli massimi di costo della miscela finale",
+        "imporre una quantità massima totale da produrre della miscela finale"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "10-9",
+      "chapterId": 10,
+      "number": 9,
+      "text": "In un classico problema della dieta, l'obiettivo è:",
+      "options": [
+        "minimizzare il numero di alimenti utilizzati nella dieta",
+        "massimizzare il numero di nutrienti utilizzati nella dieta",
+        "minimizzare il costo complessivo della dieta rispettando i fabbisogni nutrizionali",
+        "massimizzare l'apporto energetico totale della dieta"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "10-10",
+      "chapterId": 10,
+      "number": 10,
+      "text": "È importante che ci sia coerenza tra le unità di misura dei coefficienti e delle variabili di un modello per:",
+      "options": [
+        "rendere più efficiente la risoluzione del modello",
+        "assicurare che i risultati abbiano senso fisico e siano corretti",
+        "ridurre al massimo il numero di variabili",
+        "poter trasformare il modello in uno di programmazione intera"
+      ],
+      "correctIndex": 1,
       "note": ""
     }
   ]

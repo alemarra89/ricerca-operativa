@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-27",
+      "createdAt": "2026-12-27T16:43:23.140Z",
+      "datasetVersion": "3a10b28942b8aa28",
+      "questions": [
+        {
+          "id": "9-1",
+          "chapterId": 9,
+          "number": 1,
+          "text": "In un modello di allocazione con risorse concorrenti, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ e bᵢ disponibilità della risorsa Rᵢ, il vincolo di disponibilità della risorsa Rᵢ è:",
+          "options": [
+            "∑ⱼ aᵢⱼ xⱼ ≤ bᵢ",
+            "∑ᵢ aᵢⱼ xⱼ ≤ bⱼ",
+            "∑ⱼ aᵢⱼ xᵢⱼ ≤ bᵢ",
+            "∑ⱼ xⱼ ≤ aᵢ bᵢ"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "2-7",
+          "chapterId": 2,
+          "number": 7,
+          "text": "Se si cambiano i valori assegnati ai parametri in un modello di Programmazione Matematica:",
+          "options": [
+            "si cambia la struttura logica del modello",
+            "si modifica la funzione obiettivo ma non i vincoli",
+            "il problema perde validità e non può essere più risolto",
+            "si ottiene una nuova istanza dello stesso modello"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "2-4",
+          "chapterId": 2,
+          "number": 4,
+          "text": "Per formulazione parametrica si intende:",
+          "options": [
+            "la soluzione numerica di un problema",
+            "la formulazione ottenuta assegnando dei valori specifici ai parametri",
+            "la rappresentazione generale del problema con parametri simbolici",
+            "l'analisi dei risultati ottenuti"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "1-7",
+          "chapterId": 1,
+          "number": 7,
+          "text": "Quando si parla di modello generalizzabile si intende un modello che:",
+          "options": [
+            "è costruito usando relazioni dipendenti dai dati osservati in un caso particolare",
+            "si basa su funzioni complesse e non lineari",
+            "è definito attraverso relazioni indipendenti dai valori specifici dei dati",
+            "può essere risolto solo con software commerciali avanzati"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "6-1",
+          "chapterId": 6,
+          "number": 1,
+          "text": "Tra le seguenti funzioni, quella lineare è:",
+          "options": [
+            "f(x₁, x₂) = 3x₁ + 2x₂",
+            "f(x₁, x₂) = x₁² + 2x₂",
+            "f(x₁, x₂) = eˣ¹ + 2x₂",
+            "f(x₁, x₂) = 3x₁x₂"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "8-2",
+          "chapterId": 8,
+          "number": 2,
+          "text": "L'ipotesi di bilanciamento del modello di trasporto classico richiede che:",
+          "options": [
+            "il numero di origini eguagli il numero di destinazioni",
+            "la somma totale delle disponibilità uguagli la somma totale delle richieste",
+            "le destinazioni superino in numero le origini",
+            "la somma totale delle disponibilità sia maggiore della somma totale delle richieste"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "8-9",
+          "chapterId": 8,
+          "number": 9,
+          "text": "In un modello di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, se si ammettono giacenze nelle destinazioni, i vincoli di destinazione diventano:",
+          "options": [
+            "∑ᵢ xᵢⱼ ≤ bⱼ",
+            "∑ᵢ xᵢⱼ ≥ bⱼ",
+            "∑ᵢ xᵢⱼ = bⱼ",
+            "∑ⱼ xᵢⱼ = aᵢ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "5-2",
+          "chapterId": 5,
+          "number": 2,
+          "text": "La distanza euclidea tra due punti p, q ∈ ℝⁿ è:",
+          "options": [
+            "la somma delle differenze tra le coordinate",
+            "la norma 1 del vettore differenza",
+            "la radice quadrata della somma dei quadrati delle differenze",
+            "la distanza massima tra le coordinate"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "1-2",
+          "chapterId": 1,
+          "number": 2,
+          "text": "L'approccio modellistico comprende:",
+          "options": [
+            "solo lo sviluppo di algoritmi",
+            "esclusivamente la costruzione di modelli matematici",
+            "la costruzione di modelli matematici e lo sviluppo di algoritmi di soluzione",
+            "l'analisi dei dati storici tramite modelli statistici"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "2-3",
+          "chapterId": 2,
+          "number": 3,
+          "text": "La differenza tra modello parametrico e modello numerico è che:",
+          "options": [
+            "il modello parametrico descrive una famiglia di problemi, mentre il modello numerico riguarda un solo caso specifico",
+            "il modello numerico è espresso in forma simbolica, il parametrico in forma numerica",
+            "il modello numerico definisce la struttura logica del problema, mentre il modello parametrico riguarda un solo caso specifico",
+            "il modello parametrico può essere risolto direttamente da un solutore"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "createdAt": "2026-12-26T15:57:55.134Z",
       "datasetVersion": "4a2385ed4d4eccfa",
