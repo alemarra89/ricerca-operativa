@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-28",
+      "createdAt": "2026-12-28T20:26:20.381Z",
+      "datasetVersion": "3a10b28942b8aa28",
+      "questions": [
+        {
+          "id": "6-1",
+          "chapterId": 6,
+          "number": 1,
+          "text": "Tra le seguenti funzioni, quella lineare è:",
+          "options": [
+            "f(x₁, x₂) = 3x₁ + 2x₂",
+            "f(x₁, x₂) = x₁² + 2x₂",
+            "f(x₁, x₂) = eˣ¹ + 2x₂",
+            "f(x₁, x₂) = 3x₁x₂"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "1-10",
+          "chapterId": 1,
+          "number": 10,
+          "text": "Un tipico problema affrontato nella Teoria dei Grafi è:",
+          "options": [
+            "la previsione di serie temporali",
+            "problemi di ottimizzazione multi-obiettivo",
+            "cammino minimo tra due nodi",
+            "problemi di ottimizzazione non vincolati"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "9-5",
+          "chapterId": 9,
+          "number": 5,
+          "text": "In un modello di allocazione con risorse alternative, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ, per imporre un limite inferiore lⱼ e uno superiore uⱼ sulla quantità totale da realizzare del prodotto Pⱼ, il vincolo corretto è:",
+          "options": [
+            "lⱼ ≤ xⱼ ≤ uⱼ",
+            "lⱼ ≤ ∑ᵢ xᵢⱼ ≤ uⱼ",
+            "lⱼ ≤ xᵢⱼ ≤ uⱼ",
+            "lⱼ ≤ ∑ᵢ aᵢⱼ xᵢⱼ ≤ uⱼ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "3-10",
+          "chapterId": 3,
+          "number": 10,
+          "text": "Il problema max f(x₁, x₂) = 3x₁ + x₂ con vincoli 2x₁ + x₂ ≤ 6, x₁ ≥ 0, x₂ ≥ 0, x₁, x₂ ∈ ℤ, si classifica come problema di:",
+          "options": [
+            "programmazione lineare continua vincolata",
+            "programmazione non lineare intera vincolata",
+            "programmazione lineare intera vincolata",
+            "programmazione lineare binaria vincolata"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "1-8",
+          "chapterId": 1,
+          "number": 8,
+          "text": "La Programmazione Lineare richiede che:",
+          "options": [
+            "la funzione obiettivo sia lineare e i vincoli siano di uguaglianza",
+            "i vincoli siano espressi con funzioni esponenziali",
+            "le variabili siano intere",
+            "la funzione obiettivo e i vincoli siano lineari"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "9-8",
+          "chapterId": 9,
+          "number": 8,
+          "text": "In un modello di trasporto, con m origini Oᵢ, i = 1,…,m, aventi disponibilità aᵢ e n destinazioni Dⱼ, j = 1,…,n, con richieste bⱼ, il vincolo di destinazione per Dⱼ è:",
+          "options": [
+            "∑ᵢ xᵢ = bⱼ",
+            "∑ⱼ xᵢⱼ = bⱼ",
+            "xᵢⱼ + xⱼᵢ = bⱼ",
+            "∑ᵢ xᵢⱼ = bⱼ"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "3-5",
+          "chapterId": 3,
+          "number": 5,
+          "text": "Il vincolo di uguaglianza 2x₁ + 4x₂ = −3 è equivalente al sistema di disuguaglianze del tipo '≥':",
+          "options": [
+            "<p>2x<sub>1</sub> + 4x<sub>2</sub> ≥ −3 e −(2x<sub>1</sub> + 4x<sub>2</sub>) ≥ 3</p>",
+            "<p>2x<sub>1</sub> + 4x<sub>2</sub> ≥ −3 e 2x<sub>1</sub> + 4x<sub>2</sub> ≥ 3</p>",
+            "2x₁ + 4x₂ ≤ 3 e 2x₁ + 4x₂ ≥ 3",
+            "<p>2x<sub>1</sub> + 4x<sub>2</sub> ≥ −3 e (−2x<sub>1</sub> − 4x<sub>2</sub>) ≥ −3</p>"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "2-6",
+          "chapterId": 2,
+          "number": 6,
+          "text": "Il ruolo di un solutore di un problema di Programmazione Matematica è:",
+          "options": [
+            "formulare il modello generale",
+            "fornire i dati di input",
+            "risolvere il modello numerico per una specifica istanza",
+            "risolvere il modello parametrico"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "9-7",
+          "chapterId": 9,
+          "number": 7,
+          "text": "In un modello di trasporto bilanciato, con m origini Oᵢ, i = 1,…,m, aventi disponibilità aᵢ e n destinazioni Dⱼ, j = 1,…,n, con richiesta bⱼ, il vincolo di origine per Oᵢ è:",
+          "options": [
+            "∑ⱼ xᵢⱼ = aᵢ",
+            "∑ⱼ xⱼ = aᵢ",
+            "∑ⱼ xᵢⱼ ≤ bⱼ",
+            "xᵢⱼ = aⱼ"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "9-1",
+          "chapterId": 9,
+          "number": 1,
+          "text": "In un modello di allocazione con risorse concorrenti, con m risorse Rᵢ, i = 1,…,m, e n prodotti Pⱼ, j = 1,…,n, con aᵢⱼ consumo della risorsa Rᵢ per unità di prodotto Pⱼ e bᵢ disponibilità della risorsa Rᵢ, il vincolo di disponibilità della risorsa Rᵢ è:",
+          "options": [
+            "∑ⱼ aᵢⱼ xⱼ ≤ bᵢ",
+            "∑ᵢ aᵢⱼ xⱼ ≤ bⱼ",
+            "∑ⱼ aᵢⱼ xᵢⱼ ≤ bᵢ",
+            "∑ⱼ xⱼ ≤ aᵢ bᵢ"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "createdAt": "2026-12-27T16:43:23.140Z",
       "datasetVersion": "3a10b28942b8aa28",
