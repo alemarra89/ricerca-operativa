@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-29",
+      "createdAt": "2026-12-29T17:37:47.209Z",
+      "datasetVersion": "3a10b28942b8aa28",
+      "questions": [
+        {
+          "id": "8-8",
+          "chapterId": 8,
+          "number": 8,
+          "text": "Per rendere bilanciato un modello di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, e con disponibilità maggiore della richiesta, si introduce una destinazione fittizia D₀ con costi di trasporto da tutte le origini verso tale destinazione:",
+          "options": [
+            "cᵢ₀ = +∞",
+            "cᵢ₀ = 1",
+            "cᵢ₀ = 0",
+            "cᵢ₀ = −1"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "4-7",
+          "chapterId": 4,
+          "number": 7,
+          "text": "Considera il problema max f(x) = 1 - x² con vincolo -2 ≤ x ≤ 2, il problema equivalente di minimo è:",
+          "options": [
+            "min f(x) = x²-1 con vincolo -2 ≤ x ≤ 2",
+            "min f(x) = 1 - x² con vincolo -2 ≤ x ≤ 2",
+            "min f(x) = -1+x² con vincolo x ≥ 2",
+            "min f(x) = x²-1 con vincolo x ≤ -2"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "6-8",
+          "chapterId": 6,
+          "number": 8,
+          "text": "L'ipotesi di proporzionalità per un problema di ottimizzazione implica che:",
+          "options": [
+            "il contributo delle variabili alle funzioni del problema è dato dalla somma dei contributi di ogni singola variabile",
+            "il contributo di una variabile nelle funzioni del problema è determinato dal suo valore moltiplicato per una costante",
+            "tutte le variabili sono indipendenti",
+            "la funzione obiettivo è costante"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "4-4",
+          "chapterId": 4,
+          "number": 4,
+          "text": "Nel problema min f(x) = x³ con vincolo x ∈ ℝ, il problema è:",
+          "options": [
+            "ammissibile con punto di minimo globale in x* = 0",
+            "illimitato inferiormente",
+            "limitato inferiormente ma privo di punto di minimo",
+            "inammissibile"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "8-1",
+          "chapterId": 8,
+          "number": 1,
+          "text": "Le origini in un modello di trasporto sono:",
+          "options": [
+            "i luoghi di produzione o spedizione",
+            "i costi unitari di trasporto",
+            "i magazzini di deposito",
+            "i clienti che ricevono la merce"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "8-6",
+          "chapterId": 8,
+          "number": 6,
+          "text": "In un problema di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, l'esistenza di una soluzione ammissibile è garantita dalla condizione:",
+          "options": [
+            "∑ᵢ aᵢ ≠ ∑ⱼ bⱼ",
+            "∑ᵢ aᵢ &lt; ∑ⱼ bⱼ",
+            "∑ᵢ aᵢ = ∑ⱼ bⱼ",
+            "∑ᵢ aᵢ &gt; ∑ⱼ bⱼ"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "7-10",
+          "chapterId": 7,
+          "number": 10,
+          "text": "I modelli multi-periodo rispetto al modello base di allocazione di risorse:",
+          "options": [
+            "considerano più periodi di pianificazione e la possibilità di scorte",
+            "trascurano la capacità delle risorse nel tempo",
+            "ottimizzano un solo periodo con risorse infinite",
+            "fissano le quantità prodotte a priori"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "7-6",
+          "chapterId": 7,
+          "number": 6,
+          "text": "Le risorse concorrenti si differenziano da quelle alternative perché:",
+          "options": [
+            "le risorse concorrenti non sono sostituibili tra loro nella produzione di un bene, mentre le alternative si",
+            "le alternative devono essere impiegate tutte nella produzione di un bene, le concorrenti no",
+            "le risorse alternative sono sempre più costose",
+            "le risorse concorrenti si applicano solo ai servizi"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "4-3",
+          "chapterId": 4,
+          "number": 3,
+          "text": "Un problema di minimizzazione min f(x) con vincolo x ∈ S è illimitato inferiormente se:",
+          "options": [
+            "non ha soluzioni ammissibili",
+            "f(x) è costante per ogni x ∈ S",
+            "f(x) può assumere valori arbitrariamente piccoli per x ∈ S",
+            "esiste un valore L tale chef (x) ≥ L per ogni x ∈ S"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "10-2",
+          "chapterId": 10,
+          "number": 2,
+          "text": "La differenza principale tra un modello di miscelazione e un modello di allocazione ottima di risorse è:",
+          "options": [
+            "non c'è, sono due modi diversi di modellare lo stesso problema decisionale",
+            "nei modelli di miscelazione si ripartiscono risorse tra diverse miscele, nei modelli di allocazione si combinano risorse per creare un unico prodotto finale",
+            "i modelli di miscelazione sono quadratici, quelli di allocazione lineari",
+            "nei modelli di miscelazione si combinano risorse per ottenere un solo prodotto finale, nei modelli di allocazione le risorse vengono distribuite tra più prodotti diversi"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "createdAt": "2026-12-28T20:26:20.381Z",
       "datasetVersion": "3a10b28942b8aa28",
