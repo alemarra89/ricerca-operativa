@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-30",
+      "createdAt": "2026-12-30T20:32:05.682Z",
+      "datasetVersion": "a9187cde910f52d8",
+      "questions": [
+        {
+          "id": "12-9",
+          "chapterId": 12,
+          "number": 9,
+          "text": "Se un problema di PL di minimizzazione ha un insieme ammissibile che è un poliedro che non contiene rette, non vuoto e non limitato, allora:",
+          "options": [
+            "il problema è inammissibile",
+            "il problema è illimitato inferiormente",
+            "il problema può essere inammissibile o illimitato inferiormente",
+            "il problema ammette soluzione ottima in un vertice o è ilimitato inferiormente"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "2-2",
+          "chapterId": 2,
+          "number": 2,
+          "text": "In un modello di Programmazione Matematica, le variabili decisionali rappresentano:",
+          "options": [
+            "le quantità da determinare per prendere una decisione",
+            "i dati noti del problema",
+            "i vincoli da rispettare",
+            "i risultati ottimali"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "10-5",
+          "chapterId": 10,
+          "number": 5,
+          "text": "In un modello di miscelazione, i vincoli di qualità minima impongono che:",
+          "options": [
+            "il costo della miscela sia inferiore a una soglia prefissata",
+            "le quantità dei componenti all'interno della miscela finale siano tutte uguali",
+            "la quantità totale di ciascun componente nella miscela sia almeno pari a un valore minimo",
+            "ogni componente sia utilizzato nella miscela finale al massimo livello possibile"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "8-1",
+          "chapterId": 8,
+          "number": 1,
+          "text": "Le origini in un modello di trasporto sono:",
+          "options": [
+            "i luoghi di produzione o spedizione",
+            "i costi unitari di trasporto",
+            "i magazzini di deposito",
+            "i clienti che ricevono la merce"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "1-5",
+          "chapterId": 1,
+          "number": 5,
+          "text": "Durante la fase di costruzione e analisi di un modello, è importante:",
+          "options": [
+            "analizzare le proprietà teoriche del modello per comprenderne il comportamento",
+            "evitare di introdurre vincoli per lasciare libertà al decisore",
+            "eliminare parametri rilevanti per favorire rapidità di risoluzione",
+            "determinare una soluzione numerica"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "7-10",
+          "chapterId": 7,
+          "number": 10,
+          "text": "I modelli multi-periodo rispetto al modello base di allocazione di risorse:",
+          "options": [
+            "considerano più periodi di pianificazione e la possibilità di scorte",
+            "trascurano la capacità delle risorse nel tempo",
+            "ottimizzano un solo periodo con risorse infinite",
+            "fissano le quantità prodotte a priori"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "7-5",
+          "chapterId": 7,
+          "number": 5,
+          "text": "In un modello di allocazione di risorse alternative, la variabile decisionale xᵢⱼ (associata alla risorsa Rᵢ e al prodotto Pⱼ) rappresenta:",
+          "options": [
+            "la quantità totale prodotta del bene Pⱼ utilizzando tutte le risorse",
+            "la quantità del bene Pⱼ prodotta utilizzando la risorsa Rᵢ",
+            "la disponibilità massima della risorsa Rᵢ",
+            "la quantità di risorsa Rᵢ necessaria per produrre un'unità del bene Pⱼ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "5-2",
+          "chapterId": 5,
+          "number": 2,
+          "text": "La distanza euclidea tra due punti p, q ∈ ℝⁿ è:",
+          "options": [
+            "la somma delle differenze tra le coordinate",
+            "la norma 1 del vettore differenza",
+            "la radice quadrata della somma dei quadrati delle differenze",
+            "la distanza massima tra le coordinate"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "1-10",
+          "chapterId": 1,
+          "number": 10,
+          "text": "Un tipico problema affrontato nella Teoria dei Grafi è:",
+          "options": [
+            "la previsione di serie temporali",
+            "problemi di ottimizzazione multi-obiettivo",
+            "cammino minimo tra due nodi",
+            "problemi di ottimizzazione non vincolati"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "2-6",
+          "chapterId": 2,
+          "number": 6,
+          "text": "Il ruolo di un solutore di un problema di Programmazione Matematica è:",
+          "options": [
+            "formulare il modello generale",
+            "fornire i dati di input",
+            "risolvere il modello numerico per una specifica istanza",
+            "risolvere il modello parametrico"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "createdAt": "2026-12-29T17:37:47.209Z",
       "datasetVersion": "3a10b28942b8aa28",

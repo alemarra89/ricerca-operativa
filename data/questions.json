@@ -1,6 +1,6 @@
 {
-  "version": "3a10b28942b8aa28",
-  "fetchedAt": "2026-12-29T17:37:47.092Z",
+  "version": "a9187cde910f52d8",
+  "fetchedAt": "2026-12-30T20:32:05.520Z",
   "source": {
     "spreadsheetId": "1s_dlpCpsg91xXp7AvCzCbTqwTKY8bmy0d5bGmrsjqw0",
     "sheetId": 968179977,
@@ -91,17 +91,17 @@
     {
       "id": 11,
       "title": "Capitolo 11",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
       "id": 12,
       "title": "Capitolo 12",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
@@ -1560,6 +1560,286 @@
         "assicurare che i risultati abbiano senso fisico e siano corretti",
         "ridurre al massimo il numero di variabili",
         "poter trasformare il modello in uno di programmazione intera"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "11-1",
+      "chapterId": 11,
+      "number": 1,
+      "text": "Per il problema min f = x₁ + 3x₂ con vincoli x₁ + 4x₂ ≥ 2, x₁ ≥ 0, quale tra i seguenti vettori è normale al primo vincolo:",
+      "options": [
+        "il vettore (1,1)",
+        "il vettore (1,2)",
+        "il vettore (-1,-4)",
+        "il vettore (1,3)"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "11-2",
+      "chapterId": 11,
+      "number": 2,
+      "text": "Per il problema min f = x₁ + 3x₂ con vincoli x₂ ≥ 2, x₁ ≥ 0, la direzione di decrescita della funzione obiettivo è:",
+      "options": [
+        "indicata dal vettore (-1,-1)",
+        "indicata dal vettore (-1,-3)",
+        "indicata dal vettore (1,3)",
+        "una qualunque direzione nel primo quadrante"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "11-3",
+      "chapterId": 11,
+      "number": 3,
+      "text": "Siano date le variabili x₁ e x₂ non negative, allora la seguente regione ammissibile con vertici A, B e C evidenziata in figura è definita dai vincoli:",
+      "options": [
+        "x₁ + x₂ ≤ 12x₁ + x₂ ≥ 1 x₂ ≥ x₁ x₁, x₂ ≥ 0",
+        "x₁ + x₂ ≥ 12x₁ + x₂ ≥ 1 x₂ ≤ x₁ x₁, x₂ ≥ 0",
+        "x₁ + x₂ ≥ 12x₁ + x₂ ≤ 1 x₂ ≥ x₁ x₁, x₂ ≥ 0",
+        "x₁ + x₂ ≤ 12x₁ + x₂ ≥ 1 x₂ ≤ x₁ x₁, x₂ ≥ 0"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "11-4",
+      "chapterId": 11,
+      "number": 4,
+      "text": "Siano date le variabili x₁ e x₂ non negative, allora la seguente regione ammissibile con vertici D, E, F e G evidenziata in figura è definita dai vincoli:",
+      "options": [
+        "x₁ + x₂ ≤ 12x₁ + x₂ ≥ 1 x₂ ≥ x₁ x₁, x₂ ≥ 0",
+        "x₁ + x₂ ≥ 12x₁ + x₂ ≥ 1 x₂ ≤ x₁ x₁, x₂ ≥ 0",
+        "x₁ + x₂ ≥ 12x₁ + x₂ ≤ 1 x₂ ≥ x₁ x₁, x₂ ≥ 0",
+        "x₁ + x₂ ≤ 12x₁ + x₂ ≥ 1 x₂ ≤ x₁ x₁, x₂ ≥ 0"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "11-5",
+      "chapterId": 11,
+      "number": 5,
+      "text": "Dato il problema di PL min x₁ + x₂ s.t. 3x₁ + x₂ ≥ 2 2x₁ −x₂ ≤ 1 x₁ + x₂ ≥ 2 x₁, x₂ ≥ 0 possiamo dire che:",
+      "options": [
+        "il problema è illimitato inferiormente",
+        "la regione ammissibile è chiusa e limitata",
+        "all'ottimo la funzione obiettivo vale 2",
+        "all'ottimo la funzione obiettivo vale 0"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "11-6",
+      "chapterId": 11,
+      "number": 6,
+      "text": "Dato il problema di PL max x₁ - x₂ s.t. 3x₁ + x₂ ≥ 2 2x₁ − x₂ ≤ 1 x₁ + x₂ ≥ 2 x₁, x₂ ≥ 0 possiamo dire che:",
+      "options": [
+        "il problema è illimitato superiormente",
+        "la regione ammissibile è chiusa e limitata",
+        "all'ottimo la funzione obiettivo vale 2",
+        "all'ottimo la funzione obiettivo vale 0"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "11-7",
+      "chapterId": 11,
+      "number": 7,
+      "text": "Dato il problema di PL min x₁ + 2x₂ s.t. x₁ + x₂ ≥ 5 2x₁ + x₂ ≥ 8 x₁, x₂ ≥ 0 si ha che:",
+      "options": [
+        "la soluzione ottima è unica nel punto (3,2) con valore ottimo 7",
+        "il problema è illimitato inferiormente",
+        "la soluzione ottima è unica nel punto (5,0) con valore ottimo 5",
+        "il problema è inammissibile"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "11-8",
+      "chapterId": 11,
+      "number": 8,
+      "text": "Dato il problema di PL max 3x₁ + x₂ s.t. −x₁ + x₂ ≥ 1 x₁ ≥ 0 x₂ ≥ 0 si ha che:",
+      "options": [
+        "il problema è inammissibile",
+        "la soluzione ottima è unica nel punto (1,1) con valore ottimo 4",
+        "tutte le soluzioni appartenenti alla semiretta di equazione x₂ = x₁ + 1, con x₁ ≥ 0, sono ottime",
+        "il problema è illimitato superiormente"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "11-9",
+      "chapterId": 11,
+      "number": 9,
+      "text": "Dato il problema di PL min x₁ + 2x₂ s.t. x₁ + 2x₂ ≥ 6 x₁ + x₂ ≥ 4 x₁, x₂ ≥ 0 si ha che:",
+      "options": [
+        "tutte le soluzioni appartenenti al segmento di estremi (2,2) e (6,0) sono ottime con valore ottimo 6",
+        "il problema è illimitato superiormente",
+        "tutte le soluzioni appartenenti al segmento di estremi (0,3) e (6,0) sono ottime con valore ottimo 6",
+        "la soluzione ottima è unica nel punto (2,2) con valore ottimo 6"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "11-10",
+      "chapterId": 11,
+      "number": 10,
+      "text": "Se la regione ammissibile di un problema di PL è compresa tra le due rette parallele x₁ + x₂ = 4 e x₁ + x₂ = 8, allora",
+      "options": [
+        "la regione ha sempre un unico vertice",
+        "la regione non ha vertici e può portare il problema ad avere soluzioni multiple o ad essere illimitato",
+        "la funzione obiettivo del problema assume sempre un valore costante nei punti di questa regione",
+        "la regione non ha vertici e il problema risultante è inammissibile per definizione"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "12-1",
+      "chapterId": 12,
+      "number": 1,
+      "text": "Se l'insieme ammissibile S di un problema di PL è un politopo, allora:",
+      "options": [
+        "S non è convesso",
+        "S deve contenere rette",
+        "S è sempre limitato",
+        "S può contenere semirette"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "12-2",
+      "chapterId": 12,
+      "number": 2,
+      "text": "Dati i seguenti vincoli x₁ + 2x₂ - x₃ ≥ 0 e x₁ + 2x₂ - x₃ ≤ 0, la loro intersezione individua:",
+      "options": [
+        "un insieme vuoto",
+        "un punto",
+        "un iperpiano",
+        "un insieme chiuso e limitato"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "12-3",
+      "chapterId": 12,
+      "number": 3,
+      "text": "Tra i punti A,B,C,D,E, i vertici del poliedro illimitato in Figura sono:",
+      "options": [
+        "A, B, D, E",
+        "essendo illimitato, non ha vertici",
+        "A, B, C, D",
+        "A, B, D"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "12-4",
+      "chapterId": 12,
+      "number": 4,
+      "text": "Una regione ammissibile del tipo S = { (x₁, x₂) ∈ ℝ² : x₁ ≥ 0 }:",
+      "options": [
+        "non presenta vertici",
+        "è limitata",
+        "genera un problema inammissibile",
+        "non contiene rette"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "12-5",
+      "chapterId": 12,
+      "number": 5,
+      "text": "Dato un insieme ammissibile P di un problema di PL, si consideri l'insieme dei vincoli attivi I(w) nel punto w, con w ∈ P.Se il sistema formato da tali vincoli in forma di uguaglianza ammette un'unica soluzione, possiamo allora affermare che:",
+      "options": [
+        "w è un vertice di P",
+        "w può essere un vertice di P, ma solo se tutti i vincoli attivi in w sono linearmente indipendenti tra loro",
+        "w si trova sicuramente sulla frontiera dell'insieme ammissibile, ma non è un vertice",
+        "w è un punto interno di P e quindi non è un vertice"
+      ],
+      "correctIndex": 0,
+      "note": ""
+    },
+    {
+      "id": "12-6",
+      "chapterId": 12,
+      "number": 6,
+      "text": "In un poliedro P in ℝ³ definito da cinque vincoli, un sistema formato da tre di questi vincoli in forma di uguaglianze ha soluzione unica w, allora:",
+      "options": [
+        "w è un vertice di P",
+        "w può essere un vertice di P, ma solo se i tre vincoli sono linearmente indipendenti tra loro",
+        "w può essere un vertice di P, ma solo se soddisfa (non necessariamente all'uguaglianza) anche i restanti due vincoli di P, ossia appartiene a P",
+        "w può essere un vertice di P, ma solo se è attivo anche in un ulteriore quarto vincolo"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "12-7",
+      "chapterId": 12,
+      "number": 7,
+      "text": "Dato il seguente problema di PL, un vertice del poliedro definito dai suoi vincoli è: min 4x1 − x2 s.t. x1 + x2 ≥ 4 2x1 − x2 ≥ 2 x1, x2 ≥ 0",
+      "options": [
+        "(x₁, x₂) = (4, 0)",
+        "(x₁, x₂) = (2,2)",
+        "(x₁, x₂) = (3,1)",
+        "(x₁, x₂) = (1,4)"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "12-8",
+      "chapterId": 12,
+      "number": 8,
+      "text": "Il teorema fondamentale della Programmazione Lineare afferma che un problema di PL la cui regione ammissibile non contiene rette:",
+      "options": [
+        "ha sempre soluzione unica",
+        "è o inammissibile, o illimitato, oppure ammette soluzione ottima in un vertice",
+        "è sempre limitato",
+        "è o inammissibile, o illimitato, o ammette soluzione ottima in un vertice, oppure è limitato ma privo di soluzione ottima"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "12-9",
+      "chapterId": 12,
+      "number": 9,
+      "text": "Se un problema di PL di minimizzazione ha un insieme ammissibile che è un poliedro che non contiene rette, non vuoto e non limitato, allora:",
+      "options": [
+        "il problema è inammissibile",
+        "il problema è illimitato inferiormente",
+        "il problema può essere inammissibile o illimitato inferiormente",
+        "il problema ammette soluzione ottima in un vertice o è ilimitato inferiormente"
+      ],
+      "correctIndex": 3,
+      "note": ""
+    },
+    {
+      "id": "12-10",
+      "chapterId": 12,
+      "number": 10,
+      "text": "Se un problema di PL presenta vincoli di bound sulle variabili x ∈ ℝⁿ, del tipo ℓ ≤ x ≤ u, con ℓ ∈ ℝⁿ e u ∈ ℝⁿ:",
+      "options": [
+        "il problema ammette soluzione unica",
+        "il problema ammette almeno una soluzione ottima in un vertice della regione ammissibile",
+        "il problema può essere limitato inferiormente ma privo di soluzione ottima",
+        "il problema ammette sempre una soluzione ottima unica in un vertice del poliedro"
       ],
       "correctIndex": 1,
       "note": ""
