@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2026-12-31",
+      "createdAt": "2026-12-31T17:35:23.881Z",
+      "datasetVersion": "a9187cde910f52d8",
+      "questions": [
+        {
+          "id": "3-9",
+          "chapterId": 3,
+          "number": 9,
+          "text": "Il problema min f(x₁, x₂) = (x₁ − 3)² + 2x₂ con vincoli x₁ + x₂ ≥ 4, x₁ ∈ ℝ, x₂ ∈ {0, 1}, si classifica come problema di:",
+          "options": [
+            "programmazione non lineare mista binaria vincolata",
+            "programmazione lineare mista binaria vincolata",
+            "programmazione non lineare continua vincolata",
+            "programmazione non lineare mista binaria non vincolata"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "8-6",
+          "chapterId": 8,
+          "number": 6,
+          "text": "In un problema di trasporto con disponibilità aᵢ nelle origini Oᵢ e richieste bⱼ nelle destinazioni Dⱼ, l'esistenza di una soluzione ammissibile è garantita dalla condizione:",
+          "options": [
+            "∑ᵢ aᵢ ≠ ∑ⱼ bⱼ",
+            "∑ᵢ aᵢ &lt; ∑ⱼ bⱼ",
+            "∑ᵢ aᵢ = ∑ⱼ bⱼ",
+            "∑ᵢ aᵢ &gt; ∑ⱼ bⱼ"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "4-9",
+          "chapterId": 4,
+          "number": 9,
+          "text": "Dato il problema di massimo max f(x) con vincolo x ∈ S, un punto x*∈ S è punto di massimo globale se:",
+          "options": [
+            "f(x*) ≤ f(x) per ogni x ∈ S",
+            "f(x*) ≥ f(x) per ogni x ∈ S",
+            "f(x*) = f(x) per ogni x ∈ S",
+            "f(x*) &lt; f(x) per ogni x ∈ S"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "3-7",
+          "chapterId": 3,
+          "number": 7,
+          "text": "Si consideri il problema: max x₁ + x₂ con vincoli x₁ ∈ {0,1}, x₂ ∈ {0,1}",
+          "options": [
+            "il problema è di programmazione non lineare",
+            "il problema è di ottimizzazione mista",
+            "il problema è di ottimizzazione booleana",
+            "il problema è di ottimizzazione continua"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "2-2",
+          "chapterId": 2,
+          "number": 2,
+          "text": "In un modello di Programmazione Matematica, le variabili decisionali rappresentano:",
+          "options": [
+            "le quantità da determinare per prendere una decisione",
+            "i dati noti del problema",
+            "i vincoli da rispettare",
+            "i risultati ottimali"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "9-10",
+          "chapterId": 9,
+          "number": 10,
+          "text": "Un problema di trasporto con disponibilità aᵢ nelle origini Oᵢ, i = 1,…,m, e richieste bⱼ nelle destinazioni Dⱼ, j = 1,…,n, è bilanciato quando:",
+          "options": [
+            "ogni origine spedisce tutta la sua quantità disponibile a una sola destinazione, e ogni destinazione riceve l'intera quantità richiesta da una sola origine, quindi c'è una corrispondenza biunivoca tra origini e destinazioni",
+            "∑ᵢ aᵢ ≥ ∑ⱼ bⱼ",
+            "∑ᵢ aᵢ = ∑ⱼ bⱼ",
+            "ogni origine spedisce la stessa quantità di merce"
+          ],
+          "correctIndex": 2,
+          "note": ""
+        },
+        {
+          "id": "8-2",
+          "chapterId": 8,
+          "number": 2,
+          "text": "L'ipotesi di bilanciamento del modello di trasporto classico richiede che:",
+          "options": [
+            "il numero di origini eguagli il numero di destinazioni",
+            "la somma totale delle disponibilità uguagli la somma totale delle richieste",
+            "le destinazioni superino in numero le origini",
+            "la somma totale delle disponibilità sia maggiore della somma totale delle richieste"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "2-7",
+          "chapterId": 2,
+          "number": 7,
+          "text": "Se si cambiano i valori assegnati ai parametri in un modello di Programmazione Matematica:",
+          "options": [
+            "si cambia la struttura logica del modello",
+            "si modifica la funzione obiettivo ma non i vincoli",
+            "il problema perde validità e non può essere più risolto",
+            "si ottiene una nuova istanza dello stesso modello"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "7-1",
+          "chapterId": 7,
+          "number": 1,
+          "text": "L'obiettivo principale di un modello di allocazione ottima di risorse è:",
+          "options": [
+            "distribuire risorse limitate tra diversi impieghi",
+            "minimizzare il numero di risorse impiegate",
+            "assegnare le risorse in modo casuale",
+            "garantire la massima equità tra prodotti"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "4-4",
+          "chapterId": 4,
+          "number": 4,
+          "text": "Nel problema min f(x) = x³ con vincolo x ∈ ℝ, il problema è:",
+          "options": [
+            "ammissibile con punto di minimo globale in x* = 0",
+            "illimitato inferiormente",
+            "limitato inferiormente ma privo di punto di minimo",
+            "inammissibile"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "createdAt": "2026-12-30T20:32:05.682Z",
       "datasetVersion": "a9187cde910f52d8",
