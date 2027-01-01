@@ -1,6 +1,6 @@
 {
-  "version": "a9187cde910f52d8",
-  "fetchedAt": "2026-12-31T17:35:23.711Z",
+  "version": "77226f6d681c957c",
+  "fetchedAt": "2027-01-01T17:48:18.569Z",
   "source": {
     "spreadsheetId": "1s_dlpCpsg91xXp7AvCzCbTqwTKY8bmy0d5bGmrsjqw0",
     "sheetId": 968179977,
@@ -107,9 +107,9 @@
     {
       "id": 13,
       "title": "Capitolo 13",
-      "questionCount": 0,
-      "available": false,
-      "status": "empty",
+      "questionCount": 10,
+      "available": true,
+      "status": "ready",
       "issues": []
     },
     {
@@ -1842,6 +1842,146 @@
         "il problema ammette sempre una soluzione ottima unica in un vertice del poliedro"
       ],
       "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "13-1",
+      "chapterId": 13,
+      "number": 1,
+      "text": "Il Teorema Fondamentale della Programmazione Lineare afferma che, se un problema di PL non è inammissibile né illimitato e il poliedro ammissibile non contiene rette, allora:",
+      "options": [
+        "la soluzione ottima è unica",
+        "la soluzione ottima coincide con un vertice del poliedro ammissibile",
+        "il problema può ammettere soluzione ottima o meno, a seconda che il poliedro ammissibile sia limitato o meno",
+        "il poliedro ammissibile è sempre limitato"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "13-2",
+      "chapterId": 13,
+      "number": 2,
+      "text": "Un'enumerazione completa dei vertici di un poliedro è in generale impraticabile:",
+      "options": [
+        "perché il numero di vertici non è noto a priori",
+        "perché un poliedro può avere infiniti vertici",
+        "perché il numero di vertici può crescere esponenzialmente con il numero di variabili",
+        "perché non sono disponibili metodi per calcolare esplicitamente i vertici del poliedro"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "13-3",
+      "chapterId": 13,
+      "number": 3,
+      "text": "Si consideri un poliedro ammissibile di un problema di PL scritto in forma standard P = { x ∈ ℝⁿ : A x = b, x ≥ 0 }, con rank(A)=m, quale tra le seguenti affermazioni è vera:",
+      "options": [
+        "P è sempre limitato",
+        "P può contenere semirette, ma non rette",
+        "P può contenere rette",
+        "P non è mai un politopo"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "13-4",
+      "chapterId": 13,
+      "number": 4,
+      "text": "Si consideri il seguente problema di PL: max 3x₁ + 2x₂ s.t. x₁ + x₂ ≤ 10 2x₁ + x₂ ≤ 12 x₁, x₂ ≥ 0 Il problema equivalente in forma standard (di minimo) è:",
+      "options": [
+        "max 3x₁ + 2x₂s.t. x₁ + x₂ − s = 10 2x₁ + x₂ − s = 12 x₁, x₂, s ≥ 0",
+        "min −3x₁ − 2x₂s.t. x₁ + x₂ + s₁ = 10 2x₁ + x₂ + s₂ = 12 x₁, x₂, s₁, s₂ ≥ 0",
+        "max 3x₁ + 2x₂s.t. x₁ + x₂ + s₁ = 10 2x₁ + x₂ + s₂ = 12 x₁, x₂, s₁, s₂ ≥ 0",
+        "min 3x₁ + 2x₂s.t. x₁ + x₂ + s₁ = 10 2x₁ + x₂ + s₂ = 12 x₁, x₂, s₁, s₂ ≥ 0"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "13-5",
+      "chapterId": 13,
+      "number": 5,
+      "text": "Si consideri il seguente problema di Programmazione Lineare: min 5x₁ − x₂ + 3x₃ s.t. 2x₁ + x₂ + x₃ ≤ 8 x₂ ≥ 0, Il problema equivalente in forma standard è:",
+      "options": [
+        "min 5x₁ − x₂ + 3x₃s.t. 2x₁ + x₂ + x₃ + u = 8 x₁, x₂, x₃, u ≥ 0",
+        "min 5x₁⁺ − 5x₁⁻ − x₂ + 3x₃⁺ − 3x₃⁻s.t. 2x₁⁺ + 2x₁⁻ + x₂ + x₃⁺ + x₃⁻ = 8 x₁⁺, x₁⁻, x₂, x₃⁺, x₃⁻ ≥ 0",
+        "min 5x₁⁺ − 5x₁⁻ − x₂ + 3x₃⁺ − 3x₃⁻s.t. 2x₁⁺ − 2x₁⁻ + x₂ + x₃⁺ − x₃⁻ + u = 8 x₁⁺, x₁⁻, x₂, x₃⁺, x₃⁻, u ≥ 0",
+        "min 5x₁⁺ − 5x₁⁻ + 3x₃s.t. 2x₁⁺ − 2x₁⁻ + x₂ + x₃ = 8 x₁⁺, x₁⁻, x₂, x₃ ≥ 0"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "13-6",
+      "chapterId": 13,
+      "number": 6,
+      "text": "Dato un poliedro in forma standard P = {x ∈ ℝⁿ : Ax = b, x ≥ 0} e una matrice di base B di A, la soluzione di base associata x̄ = (x̄ᴮ, x̄ᶠ)ᵀ, dove x̄ᴮ sono le variabili in base e x̄ᶠ quelle fuori base, si ottiene:",
+      "options": [
+        "risolvendo il sistema Ax = b e imponendo x ≥ 0",
+        "ponendo a zero le variabili di base e risolvendo il sistema sui vincoli di uguaglianza rispetto alle variabili fuori base",
+        "ponendo a zero le variabili fuori base e risolvendo il sistema sui vincoli di uguaglianza rispetto alle variabili di base",
+        "imponendo che tutte le variabili di base siano strettamente positive"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "13-7",
+      "chapterId": 13,
+      "number": 7,
+      "text": "In un problema in forma standard, si sceglie una base e si calcola la soluzione di base associata x̄ = (x̄ᴮ, x̄ᶠ)ᵀ, dove x̄ᴮ sono le variabili in base e x̄ᶠ quelle fuori base. Se alcune componenti di x̄ᴮ risultano negative, allora:",
+      "options": [
+        "la scelta di colonne non generava una base",
+        "la soluzione ottenuta x̄ è ammissibile ma non ottima",
+        "la soluzione x̄ è una soluzione di base ma non è ammissibile",
+        "la soluzione x̄ è un vertice del poliedro ammissibile"
+      ],
+      "correctIndex": 2,
+      "note": ""
+    },
+    {
+      "id": "13-8",
+      "chapterId": 13,
+      "number": 8,
+      "text": "Dato un problema di PL in forma standard con matrice dei vincoli A di dimensione m×n e rank(A)=m, quale delle seguenti affermazioni è corretta:",
+      "options": [
+        "tutte le possibili scelte di m colonne di A generano una base e ogni base genera sempre una SBA diversa dalle altre",
+        "alcune scelte di m colonne di A non generano una base e, anche quando la generano, possono dare luogo a soluzioni non ammissibili",
+        "solo alcune scelte di m colonne di A generano una base, e ogni base dà sempre luogo a una SBA",
+        "le SBA esistono solo se il poliedro è limitato"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "13-9",
+      "chapterId": 13,
+      "number": 9,
+      "text": "Dato un problema di PL in forma standard con matrice dei vincoli A di dimensione m×n, quale delle seguenti affermazioni è vera per una SBA:",
+      "options": [
+        "è sempre una soluzione ottima del problema",
+        "è sempre un vertice del poliedro ammissibile",
+        "è sempre associata a un'unica base ammissibile",
+        "contiene esattamente m componenti strettamente positive"
+      ],
+      "correctIndex": 1,
+      "note": ""
+    },
+    {
+      "id": "13-10",
+      "chapterId": 13,
+      "number": 10,
+      "text": "Se una soluzione di base ammissibile è degenere, allora:",
+      "options": [
+        "corrisponde a più vertici del poliedro ammissibile",
+        "è sempre ottima",
+        "può essere associata a più basi",
+        "ha esattamente m componenti strettamente positive"
+      ],
+      "correctIndex": 2,
       "note": ""
     }
   ]

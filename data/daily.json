@@ -1,6 +1,153 @@
 {
   "quizzes": [
     {
+      "date": "2027-01-01",
+      "createdAt": "2027-01-01T17:48:18.707Z",
+      "datasetVersion": "77226f6d681c957c",
+      "questions": [
+        {
+          "id": "2-8",
+          "chapterId": 2,
+          "number": 8,
+          "text": "<span data-img=\"https://ita02.s3.eu-west-1.amazonaws.com/videolezioni/prof_m.monaci/74112_IntrodAlla/tests-img/c783cf5e5ee6c348af58bd2282e2f902f79f.png\" class=\"inline-block cursor-pointer\"><img src=\"https://ita02.s3.eu-west-1.amazonaws.com/videolezioni/prof_m.monaci/74112_IntrodAlla/tests-img/c783cf5e5ee6c348af58bd2282e2f902f79f.png\" style=\"max-width: 100px; max-height: 100px;\"></span><br>Questo modello rappresenta:",
+          "options": [
+            "una soluzione ammissibile",
+            "una formulazione parametrica del problema",
+            "un'istanza del modello",
+            "un insieme di dati"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "6-1",
+          "chapterId": 6,
+          "number": 1,
+          "text": "Tra le seguenti funzioni, quella lineare è:",
+          "options": [
+            "f(x₁, x₂) = 3x₁ + 2x₂",
+            "f(x₁, x₂) = x₁² + 2x₂",
+            "f(x₁, x₂) = eˣ¹ + 2x₂",
+            "f(x₁, x₂) = 3x₁x₂"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "11-3",
+          "chapterId": 11,
+          "number": 3,
+          "text": "Siano date le variabili x₁ e x₂ non negative, allora la seguente regione ammissibile con vertici A, B e C evidenziata in figura è definita dai vincoli:",
+          "options": [
+            "x₁ + x₂ ≤ 12x₁ + x₂ ≥ 1 x₂ ≥ x₁ x₁, x₂ ≥ 0",
+            "x₁ + x₂ ≥ 12x₁ + x₂ ≥ 1 x₂ ≤ x₁ x₁, x₂ ≥ 0",
+            "x₁ + x₂ ≥ 12x₁ + x₂ ≤ 1 x₂ ≥ x₁ x₁, x₂ ≥ 0",
+            "x₁ + x₂ ≤ 12x₁ + x₂ ≥ 1 x₂ ≤ x₁ x₁, x₂ ≥ 0"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "5-10",
+          "chapterId": 5,
+          "number": 10,
+          "text": "Nei problemi di ottimizzazione mista, la definizione di punto di minimo globale:",
+          "options": [
+            "si basa su un intorno discreto",
+            "si basa su un intorno sferico aperto",
+            "non è definita",
+            "è analoga a quella dei problemi di ottimizzazione continua"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "6-3",
+          "chapterId": 6,
+          "number": 3,
+          "text": "La proprietà di additività per una funzione f implica che, per ogni x, y ∈ ℝⁿ, si ha:",
+          "options": [
+            "f(x + y) = f(x) + f(y)",
+            "f(x + y) = f(x)·f(y)",
+            "f(x + y) = f(x) − f(y)",
+            "f(x + y) = f(x)² + f(y)²"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "10-2",
+          "chapterId": 10,
+          "number": 2,
+          "text": "La differenza principale tra un modello di miscelazione e un modello di allocazione ottima di risorse è:",
+          "options": [
+            "non c'è, sono due modi diversi di modellare lo stesso problema decisionale",
+            "nei modelli di miscelazione si ripartiscono risorse tra diverse miscele, nei modelli di allocazione si combinano risorse per creare un unico prodotto finale",
+            "i modelli di miscelazione sono quadratici, quelli di allocazione lineari",
+            "nei modelli di miscelazione si combinano risorse per ottenere un solo prodotto finale, nei modelli di allocazione le risorse vengono distribuite tra più prodotti diversi"
+          ],
+          "correctIndex": 3,
+          "note": ""
+        },
+        {
+          "id": "7-5",
+          "chapterId": 7,
+          "number": 5,
+          "text": "In un modello di allocazione di risorse alternative, la variabile decisionale xᵢⱼ (associata alla risorsa Rᵢ e al prodotto Pⱼ) rappresenta:",
+          "options": [
+            "la quantità totale prodotta del bene Pⱼ utilizzando tutte le risorse",
+            "la quantità del bene Pⱼ prodotta utilizzando la risorsa Rᵢ",
+            "la disponibilità massima della risorsa Rᵢ",
+            "la quantità di risorsa Rᵢ necessaria per produrre un'unità del bene Pⱼ"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "3-4",
+          "chapterId": 3,
+          "number": 4,
+          "text": "Un vincolo di disuguaglianza del tipo g(x) ≤ b si può riscrivere come:",
+          "options": [
+            "g(x) ≥ b",
+            "−g(x) ≥ −b",
+            "g(x) ≤ b e g(x) ≥ b",
+            "g(x) = b"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        },
+        {
+          "id": "10-7",
+          "chapterId": 10,
+          "number": 7,
+          "text": "In un modello di miscelazione con n sostanze Sⱼ e m componenti Cᵢ, un vincolo di limitazione xⱼ ≤ uⱼ indica che:",
+          "options": [
+            "la sostanza Sⱼ non può superare la quantità uⱼ nella miscela finale",
+            "la sostanza Sⱼ deve essere usata almeno in quantità uⱼ nella miscela finale",
+            "la sostanza Sⱼ ha un costo massimo pari a uⱼ",
+            "la sostanza Sⱼ deve contenere al massimo uⱼ quantità di componente"
+          ],
+          "correctIndex": 0,
+          "note": ""
+        },
+        {
+          "id": "2-1",
+          "chapterId": 2,
+          "number": 1,
+          "text": "Un buon modello di Programmazione Matematica deve garantire:",
+          "options": [
+            "massima complessità per rappresentare tutti i dettagli del sistema",
+            "equilibrio tra accuratezza e semplicità nella rappresentazione delle dinamiche del sistema in esame",
+            "massima velocità di calcolo indipendentemente dalla qualità dei risultati",
+            "estrema semplicità, anche se privo di capacità descrittiva della realtà"
+          ],
+          "correctIndex": 1,
+          "note": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "createdAt": "2026-12-31T17:35:23.881Z",
       "datasetVersion": "a9187cde910f52d8",
